@@ -1,0 +1,6 @@
+Error in source(tmp, local = FALSE, echo = FALSE) : 
+  /tmp/RtmpKHlLOB/file28ebb25e5cdb51.R:1108:99: unexpected ','
+1107: 
+1108: hist(difference, breaks=seq(floor(min(difference)*10)/10, ceiling(max(difference)*10)/10, by=0.1)),
+                                                                                                        ^
+Execution halted

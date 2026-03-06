@@ -1,0 +1,95 @@
+=== between_item: Task 5, iteration 5 ===
+Started: Tue Feb 24 14:34:36 MST 2026
+==============================================================
+  PARALLEL BATCH:  between_item_analyses 
+  Iterations:      5 to 5 
+  Task ID:         5 
+  Started:         2026-02-24 14:34:36 
+==============================================================
+
+  Working dir: /home/halthuna/Econometric II/AEJ_revision_221003/data/combined 
+
+--- Loading packages ---
+--- Applying R 4.3+ patches ---
+  tuneRF patched.
+
+--- Running iterations 5 to 5 ---
+
+  >>> Iteration 5 of 50  [Task 5] 14:34:49 nmtry = 7  OOB error = 24.85% 
+Searching left ...
+mtry = 5 	OOB error = 24.67% 
+0.0071138 0.01 
+Searching right ...
+mtry = 10 	OOB error = 25.73% 
+-0.035569 0.01 
+mtry = 7  OOB error = 15.88% 
+Searching left ...
+mtry = 5 	OOB error = 15.88% 
+0 0.01 
+Searching right ...
+mtry = 10 	OOB error = 16.36% 
+-0.030207 0.01 
+mtry = 9  OOB error = 16.26% 
+Searching left ...
+mtry = 6 	OOB error = 16.39% 
+-0.007764 0.01 
+Searching right ...
+mtry = 13 	OOB error = 16.29% 
+-0.0015528 0.01 
+mtry = 11  OOB error = 13.79% 
+Searching left ...
+mtry = 8 	OOB error = 14.7% 
+-0.065934 0.01 
+Searching right ...
+mtry = 16 	OOB error = 13.38% 
+0.029304 0.01 
+mtry = 24 	OOB error = 13.43% 
+-0.0037736 0.01 
+mtry = 13  OOB error = 16.57% 
+Searching left ...
+mtry = 9 	OOB error = 17.47% 
+-0.054878 0.01 
+Searching right ...
+mtry = 19 	OOB error = 15.51% 
+0.064024 0.01 
+mtry = 28 	OOB error = 15.05% 
+0.029316 0.01 
+mtry = 42 	OOB error = 15.05% 
+0 0.01 
+mtry = 11  OOB error = 11.84% 
+Searching left ...
+mtry = 8 	OOB error = 11.92% 
+-0.0063966 0.01 
+Searching right ...
+mtry = 16 	OOB error = 11.79% 
+0.0042644 0.01 
+mtry = 12  OOB error = 11.99% 
+Searching left ...
+mtry = 8 	OOB error = 12.4% 
+-0.033684 0.01 
+Searching right ...
+mtry = 18 	OOB error = 11.59% 
+0.033684 0.01 
+mtry = 27 	OOB error = 11.79% 
+-0.017429 0.01 
+mtry = 13  OOB error = 14.92% 
+Searching left ...
+mtry = 9 	OOB error = 16.36% 
+-0.096447 0.01 
+Searching right ...
+mtry = 19 	OOB error = 13.89% 
+0.069374 0.01 
+mtry = 28 	OOB error = 13.11% 
+0.056364 0.01 
+mtry = 42 	OOB error = 12.6% 
+0.038536 0.01 
+mtry = 63 	OOB error = 12.58% 
+0.002004 0.01 
+[1] TRUE
+
+--- Saving partial results ---
+  Saved 228 matrices to:
+   /home/halthuna/Econometric II/AEJ_revision_221003/parallel_partials/partial_between_item_analyses_5.rds 
+  Completed at: 2026-02-24 14:45:39 
+
+Finished: Tue Feb 24 14:45:39 MST 2026

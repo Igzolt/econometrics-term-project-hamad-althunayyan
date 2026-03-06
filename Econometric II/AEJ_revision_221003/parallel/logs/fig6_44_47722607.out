@@ -1,0 +1,56 @@
+=== Figure_6: Task 44, iteration 44 ===
+Started: Tue Feb 24 14:40:05 MST 2026
+==============================================================
+  PARALLEL BATCH:  Figure_6 
+  Iterations:      44 to 44 
+  Task ID:         44 
+  Started:         2026-02-24 14:40:05 
+==============================================================
+
+  Working dir: /home/halthuna/Econometric II/AEJ_revision_221003/data/combined 
+
+--- Loading packages ---
+--- Applying R 4.3+ patches ---
+  tuneRF patched.
+
+--- Running iterations 44 to 44 ---
+
+  >>> Iteration 44 of 50  [Task 44] 14:40:15 nmtry = 10  OOB error = 14.9% 
+Searching left ...
+mtry = 7 	OOB error = 15.35% 
+-0.030508 0.01 
+Searching right ...
+mtry = 15 	OOB error = 14.47% 
+0.028814 0.01 
+mtry = 22 	OOB error = 14.32% 
+0.010471 0.01 
+mtry = 33 	OOB error = 14.04% 
+0.0194 0.01 
+mtry = 49 	OOB error = 14.24% 
+-0.014388 0.01 
+mtry = 12  OOB error = 14.75% 
+Searching left ...
+mtry = 8 	OOB error = 15.35% 
+-0.041096 0.01 
+Searching right ...
+mtry = 18 	OOB error = 14.55% 
+0.013699 0.01 
+mtry = 27 	OOB error = 14.02% 
+0.036458 0.01 
+mtry = 40 	OOB error = 14.24% 
+-0.016216 0.01 
+mtry = 13  OOB error = 12.27% 
+Searching left ...
+mtry = 9 	OOB error = 12.47% 
+-0.016461 0.01 
+Searching right ...
+mtry = 19 	OOB error = 12.2% 
+0.0061728 0.01 
+[1] TRUE
+
+--- Saving partial results ---
+  Saved 10 matrices to:
+   /home/halthuna/Econometric II/AEJ_revision_221003/parallel_partials/partial_Figure_6_44.rds 
+  Completed at: 2026-02-24 14:44:16 
+
+Finished: Tue Feb 24 14:44:17 MST 2026

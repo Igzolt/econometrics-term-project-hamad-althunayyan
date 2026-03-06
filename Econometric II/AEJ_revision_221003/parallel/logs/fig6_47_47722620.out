@@ -1,0 +1,52 @@
+=== Figure_6: Task 47, iteration 47 ===
+Started: Tue Feb 24 14:40:42 MST 2026
+==============================================================
+  PARALLEL BATCH:  Figure_6 
+  Iterations:      47 to 47 
+  Task ID:         47 
+  Started:         2026-02-24 14:40:42 
+==============================================================
+
+  Working dir: /home/halthuna/Econometric II/AEJ_revision_221003/data/combined 
+
+--- Loading packages ---
+--- Applying R 4.3+ patches ---
+  tuneRF patched.
+
+--- Running iterations 47 to 47 ---
+
+  >>> Iteration 47 of 50  [Task 47] 14:40:51 nmtry = 10  OOB error = 14.17% 
+Searching left ...
+mtry = 7 	OOB error = 14.29% 
+-0.0089127 0.01 
+Searching right ...
+mtry = 15 	OOB error = 13.81% 
+0.024955 0.01 
+mtry = 22 	OOB error = 13.59% 
+0.016453 0.01 
+mtry = 33 	OOB error = 13.94% 
+-0.026022 0.01 
+mtry = 12  OOB error = 14.27% 
+Searching left ...
+mtry = 8 	OOB error = 15.05% 
+-0.054867 0.01 
+Searching right ...
+mtry = 18 	OOB error = 13.46% 
+0.056637 0.01 
+mtry = 27 	OOB error = 13.51% 
+-0.0037523 0.01 
+mtry = 13  OOB error = 11.34% 
+Searching left ...
+mtry = 9 	OOB error = 11.57% 
+-0.020045 0.01 
+Searching right ...
+mtry = 19 	OOB error = 11.29% 
+0.0044543 0.01 
+[1] TRUE
+
+--- Saving partial results ---
+  Saved 10 matrices to:
+   /home/halthuna/Econometric II/AEJ_revision_221003/parallel_partials/partial_Figure_6_47.rds 
+  Completed at: 2026-02-24 14:44:24 
+
+Finished: Tue Feb 24 14:44:24 MST 2026

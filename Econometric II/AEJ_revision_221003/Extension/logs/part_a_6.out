@@ -1,0 +1,61 @@
+============================================
+Running Extension 6
+Directory: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_6
+Start time: Tue Feb 24 17:09:25 MST 2026
+============================================
+=== Extension 6: Diminishing Returns to ML Complexity ===
+  Loaded 22000 observations
+
+  MSE Staircase by Combined Difficulty:
+                        difficulty        BDM  lasso_WO      rf_WO n_obs
+1      Easy (obvious + consistent) 0.03136642 0.0346764 0.03340738  8321
+2  Medium-Easy (inconsistent only) 0.15293822 0.1199424 0.11329773  3982
+3    Medium-Hard (close-call only) 0.22783123 0.1816383 0.15623114  6462
+4 Hard (close-call + inconsistent) 0.29213808 0.1809356 0.15896539  3235
+null device 
+          1 
+
+  Incremental Gains by Difficulty:
+                        difficulty step1_BDM_to_LASSO step2_LASSO_to_RF
+1      Easy (obvious + consistent)       -0.003309975       0.001269015
+2  Medium-Easy (inconsistent only)        0.032995772       0.006644724
+3    Medium-Hard (close-call only)        0.046192937       0.025407158
+4 Hard (close-call + inconsistent)        0.111202494       0.021970194
+        total
+1 -0.00204096
+2  0.03964050
+3  0.07160009
+4  0.13317269
+null device 
+          1 
+
+  Percentage of Total Gain from Each Step:
+                        difficulty pct_LASSO    pct_RF
+1      Easy (obvious + consistent) 162.17735 -62.17735
+2  Medium-Easy (inconsistent only)  83.23754  16.76246
+3    Medium-Hard (close-call only)  64.51519  35.48481
+4 Hard (close-call + inconsistent)  83.50248  16.49752
+null device 
+          1 
+null device 
+          1 
+
+  Full Summary Table:
+                        difficulty n_obs    MSE_BDM MSE_LASSO     MSE_RF
+1      Easy (obvious + consistent)  8321 0.03136642 0.0346764 0.03340738
+2  Medium-Easy (inconsistent only)  3982 0.15293822 0.1199424 0.11329773
+3    Medium-Hard (close-call only)  6462 0.22783123 0.1816383 0.15623114
+4 Hard (close-call + inconsistent)  3235 0.29213808 0.1809356 0.15896539
+  gain_BDM_LASS gain_LASS_RF  gain_total pct_LASSO pct_RF_extra
+1  -0.003309975  0.001269015 -0.00204096 162.17735    -62.17735
+2   0.032995772  0.006644724  0.03964050  83.23754     16.76246
+3   0.046192937  0.025407158  0.07160009  64.51519     35.48481
+4   0.111202494  0.021970194  0.13317269  83.50248     16.49752
+
+  All outputs saved to: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_6/output 
+=== Extension 6 Complete ===
+============================================
+Extension 6 complete
+End time: Tue Feb 24 17:10:17 MST 2026
+Results in: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_6/output/
+============================================

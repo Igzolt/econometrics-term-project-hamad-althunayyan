@@ -1,0 +1,114 @@
+=== Combining all partial results ===
+Started: Tue Feb 24 15:54:35 MST 2026
+==============================================================
+  COMBINING RESULTS:  main_analyses 
+  Started:            2026-02-24 15:54:36 
+==============================================================
+
+  Expected result matrix dimensions:
+     50 x 20 
+     20 x 27 
+
+  Found 50 partial files.
+
+  Result matrices found: 216 
+  Skipped non-result objects: 12 
+
+  Combined 216 result matrices.
+
+  Verification: 50 of 50 rows filled (matrix: ACC_BDM )
+
+--- Running post-processing ---
+
+  Running 541 lines of post-processing...
+  Post-processing complete.
+
+[1] TRUE
+==============================================================
+  COMBINE COMPLETE:  main_analyses 
+  Finished:          2026-02-24 15:54:43 
+==============================================================
+==============================================================
+  COMBINING RESULTS:  between_subject_analyses 
+  Started:            2026-02-24 15:54:43 
+==============================================================
+
+  Expected result matrix dimensions:
+     50 x 24 
+     24 x 27 
+
+  Found 50 partial files.
+
+  Result matrices found: 216 
+  Skipped non-result objects: 12 
+
+  Combined 216 result matrices.
+
+  Verification: 50 of 50 rows filled (matrix: ACC_BDM )
+
+--- Running post-processing ---
+
+  Running 523 lines of post-processing...
+  Post-processing complete.
+
+[1] TRUE
+==============================================================
+  COMBINE COMPLETE:  between_subject_analyses 
+  Finished:          2026-02-24 15:54:51 
+==============================================================
+==============================================================
+  COMBINING RESULTS:  between_item_analyses 
+  Started:            2026-02-24 15:54:51 
+==============================================================
+
+  Expected result matrix dimensions:
+     50 x 24 
+     24 x 27 
+
+  Found 50 partial files.
+
+  Result matrices found: 216 
+  Skipped non-result objects: 12 
+
+  Combined 216 result matrices.
+
+  Verification: 50 of 50 rows filled (matrix: ACC_BDM )
+
+--- Running post-processing ---
+
+  Running 523 lines of post-processing...
+  Post-processing complete.
+
+[1] TRUE
+==============================================================
+  COMBINE COMPLETE:  between_item_analyses 
+  Finished:          2026-02-24 15:54:56 
+==============================================================
+==============================================================
+  COMBINING RESULTS:  Figure_6 
+  Started:            2026-02-24 15:54:57 
+==============================================================
+
+  Expected result matrix dimensions:
+     440 x 50 
+
+  Found 50 partial files.
+
+  Result matrices found: 6 
+  Skipped non-result objects: 4 
+
+  Combined 6 result matrices.
+
+  Verification: 440 of 440 rows filled (matrix: BDM )
+
+--- Running post-processing ---
+
+  Running 62 lines of post-processing...
+  Post-processing complete.
+
+[1] TRUE
+==============================================================
+  COMBINE COMPLETE:  Figure_6 
+  Finished:          2026-02-24 15:54:59 
+==============================================================
+Finished: Tue Feb 24 15:54:59 MST 2026

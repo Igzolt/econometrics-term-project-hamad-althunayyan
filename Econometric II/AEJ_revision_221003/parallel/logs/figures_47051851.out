@@ -1,0 +1,18 @@
+=== Generating Figures 2, 3, 4/5, 7 ===
+Started: Thu Feb 12 12:40:31 MST 2026
+Figure 2 ...
+  Done.
+Figure 3 ...
+[1] TRUE
+null device 
+          1 
+  Done.
+Figures 4 & 5 ...
+  ERROR: cannot open the connection 
+  Done.
+Figure 7 ...
+  ERROR: cannot open the connection 
+  Done.
+
+All figures complete.
+Finished: Thu Feb 12 12:40:36 MST 2026

@@ -1,0 +1,119 @@
+============================================
+Running Extension B2
+Directory: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_B2
+Start time: Tue Feb 24 17:12:34 MST 2026
+============================================
+=== Extension B2: XGBoost + SHAP Feature Decomposition ===
+  Loaded 22492 observations
+
+ ====================================================================== 
+1. XGBOOST PERFORMANCE VS. OTHER MODELS
+====================================================================== 
+
+  Model Comparison:
+        Model       MSE Improvement_over_BDM
+1         BDM 0.1511099              0.00000
+2     BDM_GoS 0.1420712              5.98156
+3   LASSO(WO) 0.1163589             22.99715
+4      RF(WO) 0.1038944             31.24579
+5 XGBoost(WO) 0.1032420             31.67757
+
+  XGBoost MSE by Surplus Bin:
+  surplus_bin    MSE_BDM  MSE_lasso     MSE_rf    MSE_xgb n_obs
+1       Clear 0.07149281 0.06543851 0.06342738 0.06160048  4448
+2  Close-call 0.24818570 0.18166571 0.15778377 0.15953544 10189
+3    Moderate 0.13240186 0.10855789 0.09831844 0.09490032  3006
+4     Obvious 0.03175913 0.03067800 0.03123616 0.02832385  4849
+
+ ====================================================================== 
+2. GLOBAL SHAP FEATURE IMPORTANCE
+====================================================================== 
+  SHAP feature groups: shap_wtp, shap_price, shap_2afc, shap_item_fe, shap_subj_fe
+
+  Global Feature Importance (mean |SHAP|):
+  Feature Mean_SHAP       Pct
+1   price 1.7740910 40.966557
+2     wtp 1.4070364 32.490688
+3    2afc 0.7542867 17.417669
+4 item_fe 0.3105989  7.172217
+5 subj_fe 0.0845706  1.952868
+null device 
+          1 
+
+ ====================================================================== 
+3. SHAP BY SURPLUS BIN (Extension 1 connection)
+====================================================================== 
+
+  Mean |SHAP| by Surplus Bin:
+  surplus_bin shap_wtp shap_price shap_2afc shap_item_fe shap_subj_fe n_obs
+1       Clear 1.484911   1.875182 0.7568764    0.3296146   0.08031724  4448
+2  Close-call 1.204294   1.385066 0.7644389    0.2977587   0.08951860 10189
+3    Moderate 1.289649   1.538683 0.7643144    0.2978338   0.10055801  3006
+4     Obvious 1.834387   2.644737 0.7243626    0.3280496   0.06816426  4849
+null device 
+          1 
+
+  Relative SHAP importance (%) by Surplus Bin:
+  surplus_bin shap_wtp shap_price shap_2afc shap_item_fe shap_subj_fe
+1       Clear 32.80193   41.42308  16.71953     7.281242     1.774221
+2  Close-call 32.19111   37.02320  20.43366     7.959172     2.392857
+3    Moderate 32.31363   38.55345  19.15077     7.462564     2.519595
+4     Obvious 32.75867   47.22997  12.93574     5.858342     1.217284
+
+ ====================================================================== 
+4. SHAP BY CONSUMER CONSISTENCY (Extension 2 connection)
+====================================================================== 
+
+  Mean |SHAP| by Consumer Consistency:
+  consistency_tercile shap_wtp shap_price shap_2afc shap_item_fe shap_subj_fe
+1    High-consistency 1.609659   1.851717 0.7713890    0.3097000   0.02630552
+2     Low-consistency 1.295006   1.644735 0.8836153    0.3113555   0.13826484
+3              Medium 1.307383   1.822010 0.6076348    0.3107823   0.09183135
+  n_obs
+1  7717
+2  7373
+3  7402
+null device 
+          1 
+
+ ====================================================================== 
+5. SHAP BY SURPLUS SIGN × CLOSE-CALL (Extension 4 connection)
+====================================================================== 
+
+  Mean |SHAP| for Close-Call Decisions by Surplus Sign:
+  surplus_sign shap_wtp shap_price shap_2afc shap_item_fe shap_subj_fe n_obs
+1     Negative 1.548550   1.153099 0.7440479    0.3068788   0.09777440  1583
+2     Positive 0.772807   1.494637 0.7496887    0.2612453   0.08841821  1785
+null device 
+          1 
+
+ ====================================================================== 
+6. SHAP DEPENDENCE PLOTS
+====================================================================== 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+
+ ====================================================================== 
+7. SHAP BY DIFFICULTY GROUP (Extension 6 connection)
+====================================================================== 
+
+  Mean |SHAP| by Difficulty Group:
+   difficulty shap_wtp shap_price shap_2afc shap_item_fe shap_subj_fe n_obs
+1        Easy 1.628446   2.162457 0.6898094    0.3239859   0.05931878  8321
+2 Medium-Easy 1.463137   1.957963 0.8630452    0.3154796   0.12467740  3982
+3 Medium-Hard 1.257529   1.439014 0.6929418    0.2933921   0.05724387  6798
+4        Hard 1.097572   1.276917 0.9077705    0.3065126   0.15422036  3391
+null device 
+          1 
+
+  All outputs saved to: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_B2/output 
+=== Extension B2 Complete ===
+============================================
+Extension B2 complete
+End time: Tue Feb 24 17:12:43 MST 2026
+Results in: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_B2/output/
+============================================

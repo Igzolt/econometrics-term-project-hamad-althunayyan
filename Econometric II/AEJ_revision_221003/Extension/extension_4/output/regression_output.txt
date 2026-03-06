@@ -1,0 +1,66 @@
+=== Model 1: Δ_MSE ~ negative surplus ===
+
+Call:
+lm(formula = delta_rf_WO ~ neg_surplus, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.82918 -0.05634 -0.04068 -0.03868  0.96132 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  0.039440   0.002570  15.348   <2e-16 ***
+neg_surplus -0.002358   0.003745  -0.629    0.529    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.234 on 15669 degrees of freedom
+Multiple R-squared:  2.529e-05,	Adjusted R-squared:  -3.853e-05 
+F-statistic: 0.3962 on 1 and 15669 DF,  p-value: 0.529
+
+
+=== Model 2: Δ_MSE ~ |surplus| × negative surplus ===
+
+Call:
+lm(formula = delta_rf_WO ~ abs_surplus * neg_surplus, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.88197 -0.07884 -0.04257  0.00104  0.92029 
+
+Coefficients:
+                         Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              0.084384   0.004394  19.206   <2e-16 ***
+abs_surplus             -0.028559   0.002280 -12.526   <2e-16 ***
+neg_surplus              0.013759   0.006365   2.162   0.0307 *  
+abs_surplus:neg_surplus -0.004544   0.003051  -1.489   0.1364    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2309 on 15667 degrees of freedom
+Multiple R-squared:  0.02635,	Adjusted R-squared:  0.02617 
+F-statistic: 141.3 on 3 and 15667 DF,  p-value: < 2.2e-16
+
+
+=== Model 3: Δ_MSE ~ close-call × negative surplus ===
+
+Call:
+lm(formula = delta_rf_WO ~ close_call * neg_surplus, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.96045 -0.05504 -0.02088 -0.00282  0.98438 
+
+Coefficients:
+                        Estimate Std. Error t value Pr(>|t|)    
+(Intercept)             0.020557   0.002823   7.282 3.43e-13 ***
+close_call              0.087737   0.006085  14.419  < 2e-16 ***
+neg_surplus            -0.019339   0.004113  -4.701 2.61e-06 ***
+close_call:neg_surplus  0.079394   0.008874   8.947  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2277 on 15667 degrees of freedom
+Multiple R-squared:  0.05306,	Adjusted R-squared:  0.05288 
+F-statistic: 292.6 on 3 and 15667 DF,  p-value: < 2.2e-16
+

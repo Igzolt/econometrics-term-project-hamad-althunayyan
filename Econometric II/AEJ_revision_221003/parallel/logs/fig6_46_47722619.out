@@ -1,0 +1,50 @@
+=== Figure_6: Task 46, iteration 46 ===
+Started: Tue Feb 24 14:40:42 MST 2026
+==============================================================
+  PARALLEL BATCH:  Figure_6 
+  Iterations:      46 to 46 
+  Task ID:         46 
+  Started:         2026-02-24 14:40:42 
+==============================================================
+
+  Working dir: /home/halthuna/Econometric II/AEJ_revision_221003/data/combined 
+
+--- Loading packages ---
+--- Applying R 4.3+ patches ---
+  tuneRF patched.
+
+--- Running iterations 46 to 46 ---
+
+  >>> Iteration 46 of 50  [Task 46] 14:40:51 nmtry = 10  OOB error = 13.48% 
+Searching left ...
+mtry = 7 	OOB error = 14.19% 
+-0.052434 0.01 
+Searching right ...
+mtry = 15 	OOB error = 13.69% 
+-0.014981 0.01 
+mtry = 12  OOB error = 14.47% 
+Searching left ...
+mtry = 8 	OOB error = 15.51% 
+-0.071553 0.01 
+Searching right ...
+mtry = 18 	OOB error = 14.32% 
+0.010471 0.01 
+mtry = 27 	OOB error = 13.96% 
+0.024691 0.01 
+mtry = 40 	OOB error = 13.94% 
+0.0018083 0.01 
+mtry = 13  OOB error = 11.41% 
+Searching left ...
+mtry = 9 	OOB error = 11.89% 
+-0.042035 0.01 
+Searching right ...
+mtry = 19 	OOB error = 11.54% 
+-0.011062 0.01 
+[1] TRUE
+
+--- Saving partial results ---
+  Saved 10 matrices to:
+   /home/halthuna/Econometric II/AEJ_revision_221003/parallel_partials/partial_Figure_6_46.rds 
+  Completed at: 2026-02-24 14:44:16 
+
+Finished: Tue Feb 24 14:44:16 MST 2026

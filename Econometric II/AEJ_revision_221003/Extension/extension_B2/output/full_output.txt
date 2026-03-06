@@ -1,0 +1,41 @@
+=== EXTENSION B2: XGBOOST + SHAP ===
+
+Model Comparison:
+        Model       MSE Improvement_over_BDM
+1         BDM 0.1511099              0.00000
+2     BDM_GoS 0.1420712              5.98156
+3   LASSO(WO) 0.1163589             22.99715
+4      RF(WO) 0.1038944             31.24579
+5 XGBoost(WO) 0.1032420             31.67757
+
+Global SHAP Importance:
+  Feature Mean_SHAP       Pct
+1   price 1.7740910 40.966557
+2     wtp 1.4070364 32.490688
+3    2afc 0.7542867 17.417669
+4 item_fe 0.3105989  7.172217
+5 subj_fe 0.0845706  1.952868
+
+SHAP by Surplus Bin:
+  surplus_bin shap_wtp shap_price shap_2afc shap_item_fe shap_subj_fe n_obs
+1       Clear 1.484911   1.875182 0.7568764    0.3296146   0.08031724  4448
+2  Close-call 1.204294   1.385066 0.7644389    0.2977587   0.08951860 10189
+3    Moderate 1.289649   1.538683 0.7643144    0.2978338   0.10055801  3006
+4     Obvious 1.834387   2.644737 0.7243626    0.3280496   0.06816426  4849
+
+SHAP by Consumer Consistency:
+  consistency_tercile shap_wtp shap_price shap_2afc shap_item_fe shap_subj_fe
+1    High-consistency 1.609659   1.851717 0.7713890    0.3097000   0.02630552
+2     Low-consistency 1.295006   1.644735 0.8836153    0.3113555   0.13826484
+3              Medium 1.307383   1.822010 0.6076348    0.3107823   0.09183135
+  n_obs
+1  7717
+2  7373
+3  7402
+
+SHAP by Difficulty Group:
+   difficulty shap_wtp shap_price shap_2afc shap_item_fe shap_subj_fe n_obs
+1        Easy 1.628446   2.162457 0.6898094    0.3239859   0.05931878  8321
+2 Medium-Easy 1.463137   1.957963 0.8630452    0.3154796   0.12467740  3982
+3 Medium-Hard 1.257529   1.439014 0.6929418    0.2933921   0.05724387  6798
+4        Hard 1.097572   1.276917 0.9077705    0.3065126   0.15422036  3391

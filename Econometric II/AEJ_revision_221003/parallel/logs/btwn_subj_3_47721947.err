@@ -1,0 +1,275 @@
+Joining with `by = join_by(subj_idx, item_id, rt1, rt2, rt3, rt4, rt5, rt6,
+rt7, rt8, rt9, rt10, rt11, rt12, rt13, rt14, rt15, rt16, rt17, rt18, rt19,
+rt20, choice1, choice2, choice3, choice4, choice5, choice6, choice7, choice8,
+choice9, choice10, choice11, choice12, choice13, choice14, choice15, choice16,
+choice17, choice18, choice19, choice20, choiceXrt1, choiceXrt2, choiceXrt3,
+choiceXrt4, choiceXrt5, choiceXrt6, choiceXrt7, choiceXrt8, choiceXrt9,
+choiceXrt10, choiceXrt11, choiceXrt12, choiceXrt13, choiceXrt14, choiceXrt15,
+choiceXrt16, choiceXrt17, choiceXrt18, choiceXrt19, choiceXrt20, wtp, price,
+item_rt_mean, item_rt_std, item_frac, response_buy, inv_rt_mean, inv_rt_sd,
+inv_rt_mean_2, inv_rt_mean_3, inv_rt_sd_2, inv_rt_sd_3, price2, price3, price4,
+yes_percent, priceXrt1, priceXrt2, priceXrt3, priceXrt4, priceXrt5, priceXrt6,
+priceXrt7, priceXrt8, priceXrt9, priceXrt10, priceXrt11, priceXrt12,
+priceXrt13, priceXrt14, priceXrt15, priceXrt16, priceXrt17, priceXrt18,
+priceXrt19, priceXrt20, rt1_2, rt2_2, rt3_2, rt4_2, rt5_2, rt6_2, rt7_2, rt8_2,
+rt9_2, rt10_2, rt11_2, rt12_2, rt13_2, rt14_2, rt15_2, rt16_2, rt17_2, rt18_2,
+rt19_2, rt20_2, rt1_3, rt2_3, rt3_3, rt4_3, rt5_3, rt6_3, rt7_3, rt8_3, rt9_3,
+rt10_3, rt11_3, rt12_3, rt13_3, rt14_3, rt15_3, rt16_3, rt17_3, rt18_3, rt19_3,
+rt20_3, choiceXrt1_2, choiceXrt2_2, choiceXrt3_2, choiceXrt4_2, choiceXrt5_2,
+choiceXrt6_2, choiceXrt7_2, choiceXrt8_2, choiceXrt9_2, choiceXrt10_2,
+choiceXrt11_2, choiceXrt12_2, choiceXrt13_2, choiceXrt14_2, choiceXrt15_2,
+choiceXrt16_2, choiceXrt17_2, choiceXrt18_2, choiceXrt19_2, choiceXrt20_2,
+choiceXrt1_3, choiceXrt2_3, choiceXrt3_3, choiceXrt4_3, choiceXrt5_3,
+choiceXrt6_3, choiceXrt7_3, choiceXrt8_3, choiceXrt9_3, choiceXrt10_3,
+choiceXrt11_3, choiceXrt12_3, choiceXrt13_3, choiceXrt14_3, choiceXrt15_3,
+choiceXrt16_3, choiceXrt17_3, choiceXrt18_3, choiceXrt19_3, choiceXrt20_3,
+item1, item2, item3, item4, item5, item6, item7, item8, item9, item10, item11,
+item12, item13, item14, item15, item16, item17, item18, item19, item20,
+choice_replace1, choice_replace2, choice_replace3, choice_replace4,
+choice_replace5, choice_replace6, choice_replace7, choice_replace8,
+choice_replace9, choice_replace10, choice_replace11, choice_replace12,
+choice_replace13, choice_replace14, choice_replace15, choice_replace16,
+choice_replace17, choice_replace18, choice_replace19, choice_replace20, wtp_1,
+wtp_2, wtp_3, wtp_4, wtp_5, wtp_6, wtp_7, wtp_8, wtp_9, wtp_10, wtp_11, wtp_12,
+wtp_13, wtp_14, wtp_15, wtp_16, wtp_17, wtp_18, wtp_19, wtp_20, subj_idx1,
+subj_idx2, subj_idx3, subj_idx4, subj_idx5, subj_idx6, subj_idx7, subj_idx8,
+subj_idx9, subj_idx10, subj_idx11, subj_idx12, subj_idx13, subj_idx14,
+subj_idx15, subj_idx16, subj_idx17, subj_idx18, subj_idx19, subj_idx20,
+subj_idx21, subj_idx22, subj_idx23, subj_idx24, subj_idx25, subj_idx26,
+subj_idx27, subj_idx28, subj_idx29, subj_idx30, subj_idx31, subj_idx32,
+subj_idx33, subj_idx34, subj_idx35, subj_idx36, subj_idx37, subj_idx38,
+subj_idx39, subj_idx40, subj_idx41, subj_idx42, subj_idx43, subj_idx44,
+subj_idx45, subj_idx46, subj_idx47, subj_idx48, subj_idx49, subj_idx50,
+subj_idx51, subj_idx52, subj_idx53, subj_idx54, subj_idx55, real_p, rt_new,
+response_buy2, item_id.f, wtp2, wtp3, surplus, surplus2, surplus3)`
+Joining with `by = join_by(subj_idx, item_id, rt1, rt2, rt3, rt4, rt5, rt6,
+rt7, rt8, rt9, rt10, rt11, rt12, rt13, rt14, rt15, rt16, rt17, rt18, rt19,
+rt20, choice1, choice2, choice3, choice4, choice5, choice6, choice7, choice8,
+choice9, choice10, choice11, choice12, choice13, choice14, choice15, choice16,
+choice17, choice18, choice19, choice20, choiceXrt1, choiceXrt2, choiceXrt3,
+choiceXrt4, choiceXrt5, choiceXrt6, choiceXrt7, choiceXrt8, choiceXrt9,
+choiceXrt10, choiceXrt11, choiceXrt12, choiceXrt13, choiceXrt14, choiceXrt15,
+choiceXrt16, choiceXrt17, choiceXrt18, choiceXrt19, choiceXrt20, wtp, price,
+item_rt_mean, item_rt_std, item_frac, response_buy, inv_rt_mean, inv_rt_sd,
+inv_rt_mean_2, inv_rt_mean_3, inv_rt_sd_2, inv_rt_sd_3, price2, price3, price4,
+yes_percent, priceXrt1, priceXrt2, priceXrt3, priceXrt4, priceXrt5, priceXrt6,
+priceXrt7, priceXrt8, priceXrt9, priceXrt10, priceXrt11, priceXrt12,
+priceXrt13, priceXrt14, priceXrt15, priceXrt16, priceXrt17, priceXrt18,
+priceXrt19, priceXrt20, rt1_2, rt2_2, rt3_2, rt4_2, rt5_2, rt6_2, rt7_2, rt8_2,
+rt9_2, rt10_2, rt11_2, rt12_2, rt13_2, rt14_2, rt15_2, rt16_2, rt17_2, rt18_2,
+rt19_2, rt20_2, rt1_3, rt2_3, rt3_3, rt4_3, rt5_3, rt6_3, rt7_3, rt8_3, rt9_3,
+rt10_3, rt11_3, rt12_3, rt13_3, rt14_3, rt15_3, rt16_3, rt17_3, rt18_3, rt19_3,
+rt20_3, choiceXrt1_2, choiceXrt2_2, choiceXrt3_2, choiceXrt4_2, choiceXrt5_2,
+choiceXrt6_2, choiceXrt7_2, choiceXrt8_2, choiceXrt9_2, choiceXrt10_2,
+choiceXrt11_2, choiceXrt12_2, choiceXrt13_2, choiceXrt14_2, choiceXrt15_2,
+choiceXrt16_2, choiceXrt17_2, choiceXrt18_2, choiceXrt19_2, choiceXrt20_2,
+choiceXrt1_3, choiceXrt2_3, choiceXrt3_3, choiceXrt4_3, choiceXrt5_3,
+choiceXrt6_3, choiceXrt7_3, choiceXrt8_3, choiceXrt9_3, choiceXrt10_3,
+choiceXrt11_3, choiceXrt12_3, choiceXrt13_3, choiceXrt14_3, choiceXrt15_3,
+choiceXrt16_3, choiceXrt17_3, choiceXrt18_3, choiceXrt19_3, choiceXrt20_3,
+item1, item2, item3, item4, item5, item6, item7, item8, item9, item10, item11,
+item12, item13, item14, item15, item16, item17, item18, item19, item20,
+choice_replace1, choice_replace2, choice_replace3, choice_replace4,
+choice_replace5, choice_replace6, choice_replace7, choice_replace8,
+choice_replace9, choice_replace10, choice_replace11, choice_replace12,
+choice_replace13, choice_replace14, choice_replace15, choice_replace16,
+choice_replace17, choice_replace18, choice_replace19, choice_replace20, wtp_1,
+wtp_2, wtp_3, wtp_4, wtp_5, wtp_6, wtp_7, wtp_8, wtp_9, wtp_10, wtp_11, wtp_12,
+wtp_13, wtp_14, wtp_15, wtp_16, wtp_17, wtp_18, wtp_19, wtp_20, subj_idx1,
+subj_idx2, subj_idx3, subj_idx4, subj_idx5, subj_idx6, subj_idx7, subj_idx8,
+subj_idx9, subj_idx10, subj_idx11, subj_idx12, subj_idx13, subj_idx14,
+subj_idx15, subj_idx16, subj_idx17, subj_idx18, subj_idx19, subj_idx20,
+subj_idx21, subj_idx22, subj_idx23, subj_idx24, subj_idx25, subj_idx26,
+subj_idx27, subj_idx28, subj_idx29, subj_idx30, subj_idx31, subj_idx32,
+subj_idx33, subj_idx34, subj_idx35, subj_idx36, subj_idx37, subj_idx38,
+subj_idx39, subj_idx40, subj_idx41, subj_idx42, subj_idx43, subj_idx44,
+subj_idx45, subj_idx46, subj_idx47, subj_idx48, subj_idx49, subj_idx50,
+subj_idx51, subj_idx52, subj_idx53, subj_idx54, subj_idx55, real_p, rt_new,
+response_buy2, item_id.f, wtp2, wtp3, surplus, surplus2, surplus3)`
+Joining with `by = join_by(subj_idx, item_id, rt1, rt2, rt3, rt4, rt5, rt6,
+rt7, rt8, rt9, rt10, rt11, rt12, rt13, rt14, rt15, rt16, rt17, rt18, rt19,
+rt20, choice1, choice2, choice3, choice4, choice5, choice6, choice7, choice8,
+choice9, choice10, choice11, choice12, choice13, choice14, choice15, choice16,
+choice17, choice18, choice19, choice20, choiceXrt1, choiceXrt2, choiceXrt3,
+choiceXrt4, choiceXrt5, choiceXrt6, choiceXrt7, choiceXrt8, choiceXrt9,
+choiceXrt10, choiceXrt11, choiceXrt12, choiceXrt13, choiceXrt14, choiceXrt15,
+choiceXrt16, choiceXrt17, choiceXrt18, choiceXrt19, choiceXrt20, wtp, price,
+item_rt_mean, item_rt_std, item_frac, response_buy, inv_rt_mean, inv_rt_sd,
+inv_rt_mean_2, inv_rt_mean_3, inv_rt_sd_2, inv_rt_sd_3, price2, price3, price4,
+yes_percent, priceXrt1, priceXrt2, priceXrt3, priceXrt4, priceXrt5, priceXrt6,
+priceXrt7, priceXrt8, priceXrt9, priceXrt10, priceXrt11, priceXrt12,
+priceXrt13, priceXrt14, priceXrt15, priceXrt16, priceXrt17, priceXrt18,
+priceXrt19, priceXrt20, rt1_2, rt2_2, rt3_2, rt4_2, rt5_2, rt6_2, rt7_2, rt8_2,
+rt9_2, rt10_2, rt11_2, rt12_2, rt13_2, rt14_2, rt15_2, rt16_2, rt17_2, rt18_2,
+rt19_2, rt20_2, rt1_3, rt2_3, rt3_3, rt4_3, rt5_3, rt6_3, rt7_3, rt8_3, rt9_3,
+rt10_3, rt11_3, rt12_3, rt13_3, rt14_3, rt15_3, rt16_3, rt17_3, rt18_3, rt19_3,
+rt20_3, choiceXrt1_2, choiceXrt2_2, choiceXrt3_2, choiceXrt4_2, choiceXrt5_2,
+choiceXrt6_2, choiceXrt7_2, choiceXrt8_2, choiceXrt9_2, choiceXrt10_2,
+choiceXrt11_2, choiceXrt12_2, choiceXrt13_2, choiceXrt14_2, choiceXrt15_2,
+choiceXrt16_2, choiceXrt17_2, choiceXrt18_2, choiceXrt19_2, choiceXrt20_2,
+choiceXrt1_3, choiceXrt2_3, choiceXrt3_3, choiceXrt4_3, choiceXrt5_3,
+choiceXrt6_3, choiceXrt7_3, choiceXrt8_3, choiceXrt9_3, choiceXrt10_3,
+choiceXrt11_3, choiceXrt12_3, choiceXrt13_3, choiceXrt14_3, choiceXrt15_3,
+choiceXrt16_3, choiceXrt17_3, choiceXrt18_3, choiceXrt19_3, choiceXrt20_3,
+item1, item2, item3, item4, item5, item6, item7, item8, item9, item10, item11,
+item12, item13, item14, item15, item16, item17, item18, item19, item20,
+choice_replace1, choice_replace2, choice_replace3, choice_replace4,
+choice_replace5, choice_replace6, choice_replace7, choice_replace8,
+choice_replace9, choice_replace10, choice_replace11, choice_replace12,
+choice_replace13, choice_replace14, choice_replace15, choice_replace16,
+choice_replace17, choice_replace18, choice_replace19, choice_replace20, wtp_1,
+wtp_2, wtp_3, wtp_4, wtp_5, wtp_6, wtp_7, wtp_8, wtp_9, wtp_10, wtp_11, wtp_12,
+wtp_13, wtp_14, wtp_15, wtp_16, wtp_17, wtp_18, wtp_19, wtp_20, subj_idx1,
+subj_idx2, subj_idx3, subj_idx4, subj_idx5, subj_idx6, subj_idx7, subj_idx8,
+subj_idx9, subj_idx10, subj_idx11, subj_idx12, subj_idx13, subj_idx14,
+subj_idx15, subj_idx16, subj_idx17, subj_idx18, subj_idx19, subj_idx20,
+subj_idx21, subj_idx22, subj_idx23, subj_idx24, subj_idx25, subj_idx26,
+subj_idx27, subj_idx28, subj_idx29, subj_idx30, subj_idx31, subj_idx32,
+subj_idx33, subj_idx34, subj_idx35, subj_idx36, subj_idx37, subj_idx38,
+subj_idx39, subj_idx40, subj_idx41, subj_idx42, subj_idx43, subj_idx44,
+subj_idx45, subj_idx46, subj_idx47, subj_idx48, subj_idx49, subj_idx50,
+subj_idx51, subj_idx52, subj_idx53, subj_idx54, subj_idx55, real_p, rt_new,
+response_buy2, item_id.f, wtp2, wtp3, surplus, surplus2, surplus3)`
+Joining with `by = join_by(subj_idx, item_id, rt1, rt2, rt3, rt4, rt5, rt6,
+rt7, rt8, rt9, rt10, rt11, rt12, rt13, rt14, rt15, rt16, rt17, rt18, rt19,
+rt20, choice1, choice2, choice3, choice4, choice5, choice6, choice7, choice8,
+choice9, choice10, choice11, choice12, choice13, choice14, choice15, choice16,
+choice17, choice18, choice19, choice20, choiceXrt1, choiceXrt2, choiceXrt3,
+choiceXrt4, choiceXrt5, choiceXrt6, choiceXrt7, choiceXrt8, choiceXrt9,
+choiceXrt10, choiceXrt11, choiceXrt12, choiceXrt13, choiceXrt14, choiceXrt15,
+choiceXrt16, choiceXrt17, choiceXrt18, choiceXrt19, choiceXrt20, wtp, price,
+item_rt_mean, item_rt_std, item_frac, response_buy, inv_rt_mean, inv_rt_sd,
+inv_rt_mean_2, inv_rt_mean_3, inv_rt_sd_2, inv_rt_sd_3, price2, price3, price4,
+yes_percent, priceXrt1, priceXrt2, priceXrt3, priceXrt4, priceXrt5, priceXrt6,
+priceXrt7, priceXrt8, priceXrt9, priceXrt10, priceXrt11, priceXrt12,
+priceXrt13, priceXrt14, priceXrt15, priceXrt16, priceXrt17, priceXrt18,
+priceXrt19, priceXrt20, rt1_2, rt2_2, rt3_2, rt4_2, rt5_2, rt6_2, rt7_2, rt8_2,
+rt9_2, rt10_2, rt11_2, rt12_2, rt13_2, rt14_2, rt15_2, rt16_2, rt17_2, rt18_2,
+rt19_2, rt20_2, rt1_3, rt2_3, rt3_3, rt4_3, rt5_3, rt6_3, rt7_3, rt8_3, rt9_3,
+rt10_3, rt11_3, rt12_3, rt13_3, rt14_3, rt15_3, rt16_3, rt17_3, rt18_3, rt19_3,
+rt20_3, choiceXrt1_2, choiceXrt2_2, choiceXrt3_2, choiceXrt4_2, choiceXrt5_2,
+choiceXrt6_2, choiceXrt7_2, choiceXrt8_2, choiceXrt9_2, choiceXrt10_2,
+choiceXrt11_2, choiceXrt12_2, choiceXrt13_2, choiceXrt14_2, choiceXrt15_2,
+choiceXrt16_2, choiceXrt17_2, choiceXrt18_2, choiceXrt19_2, choiceXrt20_2,
+choiceXrt1_3, choiceXrt2_3, choiceXrt3_3, choiceXrt4_3, choiceXrt5_3,
+choiceXrt6_3, choiceXrt7_3, choiceXrt8_3, choiceXrt9_3, choiceXrt10_3,
+choiceXrt11_3, choiceXrt12_3, choiceXrt13_3, choiceXrt14_3, choiceXrt15_3,
+choiceXrt16_3, choiceXrt17_3, choiceXrt18_3, choiceXrt19_3, choiceXrt20_3,
+item1, item2, item3, item4, item5, item6, item7, item8, item9, item10, item11,
+item12, item13, item14, item15, item16, item17, item18, item19, item20,
+choice_replace1, choice_replace2, choice_replace3, choice_replace4,
+choice_replace5, choice_replace6, choice_replace7, choice_replace8,
+choice_replace9, choice_replace10, choice_replace11, choice_replace12,
+choice_replace13, choice_replace14, choice_replace15, choice_replace16,
+choice_replace17, choice_replace18, choice_replace19, choice_replace20, wtp_1,
+wtp_2, wtp_3, wtp_4, wtp_5, wtp_6, wtp_7, wtp_8, wtp_9, wtp_10, wtp_11, wtp_12,
+wtp_13, wtp_14, wtp_15, wtp_16, wtp_17, wtp_18, wtp_19, wtp_20, subj_idx1,
+subj_idx2, subj_idx3, subj_idx4, subj_idx5, subj_idx6, subj_idx7, subj_idx8,
+subj_idx9, subj_idx10, subj_idx11, subj_idx12, subj_idx13, subj_idx14,
+subj_idx15, subj_idx16, subj_idx17, subj_idx18, subj_idx19, subj_idx20,
+subj_idx21, subj_idx22, subj_idx23, subj_idx24, subj_idx25, subj_idx26,
+subj_idx27, subj_idx28, subj_idx29, subj_idx30, subj_idx31, subj_idx32,
+subj_idx33, subj_idx34, subj_idx35, subj_idx36, subj_idx37, subj_idx38,
+subj_idx39, subj_idx40, subj_idx41, subj_idx42, subj_idx43, subj_idx44,
+subj_idx45, subj_idx46, subj_idx47, subj_idx48, subj_idx49, subj_idx50,
+subj_idx51, subj_idx52, subj_idx53, subj_idx54, subj_idx55, real_p, rt_new,
+response_buy2, item_id.f, wtp2, wtp3, surplus, surplus2, surplus3)`
+Joining with `by = join_by(subj_idx, item_id, rt1, rt2, rt3, rt4, rt5, rt6,
+rt7, rt8, rt9, rt10, rt11, rt12, rt13, rt14, rt15, rt16, rt17, rt18, rt19,
+rt20, choice1, choice2, choice3, choice4, choice5, choice6, choice7, choice8,
+choice9, choice10, choice11, choice12, choice13, choice14, choice15, choice16,
+choice17, choice18, choice19, choice20, choiceXrt1, choiceXrt2, choiceXrt3,
+choiceXrt4, choiceXrt5, choiceXrt6, choiceXrt7, choiceXrt8, choiceXrt9,
+choiceXrt10, choiceXrt11, choiceXrt12, choiceXrt13, choiceXrt14, choiceXrt15,
+choiceXrt16, choiceXrt17, choiceXrt18, choiceXrt19, choiceXrt20, wtp, price,
+item_rt_mean, item_rt_std, item_frac, response_buy, inv_rt_mean, inv_rt_sd,
+inv_rt_mean_2, inv_rt_mean_3, inv_rt_sd_2, inv_rt_sd_3, price2, price3, price4,
+yes_percent, priceXrt1, priceXrt2, priceXrt3, priceXrt4, priceXrt5, priceXrt6,
+priceXrt7, priceXrt8, priceXrt9, priceXrt10, priceXrt11, priceXrt12,
+priceXrt13, priceXrt14, priceXrt15, priceXrt16, priceXrt17, priceXrt18,
+priceXrt19, priceXrt20, rt1_2, rt2_2, rt3_2, rt4_2, rt5_2, rt6_2, rt7_2, rt8_2,
+rt9_2, rt10_2, rt11_2, rt12_2, rt13_2, rt14_2, rt15_2, rt16_2, rt17_2, rt18_2,
+rt19_2, rt20_2, rt1_3, rt2_3, rt3_3, rt4_3, rt5_3, rt6_3, rt7_3, rt8_3, rt9_3,
+rt10_3, rt11_3, rt12_3, rt13_3, rt14_3, rt15_3, rt16_3, rt17_3, rt18_3, rt19_3,
+rt20_3, choiceXrt1_2, choiceXrt2_2, choiceXrt3_2, choiceXrt4_2, choiceXrt5_2,
+choiceXrt6_2, choiceXrt7_2, choiceXrt8_2, choiceXrt9_2, choiceXrt10_2,
+choiceXrt11_2, choiceXrt12_2, choiceXrt13_2, choiceXrt14_2, choiceXrt15_2,
+choiceXrt16_2, choiceXrt17_2, choiceXrt18_2, choiceXrt19_2, choiceXrt20_2,
+choiceXrt1_3, choiceXrt2_3, choiceXrt3_3, choiceXrt4_3, choiceXrt5_3,
+choiceXrt6_3, choiceXrt7_3, choiceXrt8_3, choiceXrt9_3, choiceXrt10_3,
+choiceXrt11_3, choiceXrt12_3, choiceXrt13_3, choiceXrt14_3, choiceXrt15_3,
+choiceXrt16_3, choiceXrt17_3, choiceXrt18_3, choiceXrt19_3, choiceXrt20_3,
+item1, item2, item3, item4, item5, item6, item7, item8, item9, item10, item11,
+item12, item13, item14, item15, item16, item17, item18, item19, item20,
+choice_replace1, choice_replace2, choice_replace3, choice_replace4,
+choice_replace5, choice_replace6, choice_replace7, choice_replace8,
+choice_replace9, choice_replace10, choice_replace11, choice_replace12,
+choice_replace13, choice_replace14, choice_replace15, choice_replace16,
+choice_replace17, choice_replace18, choice_replace19, choice_replace20, wtp_1,
+wtp_2, wtp_3, wtp_4, wtp_5, wtp_6, wtp_7, wtp_8, wtp_9, wtp_10, wtp_11, wtp_12,
+wtp_13, wtp_14, wtp_15, wtp_16, wtp_17, wtp_18, wtp_19, wtp_20, subj_idx1,
+subj_idx2, subj_idx3, subj_idx4, subj_idx5, subj_idx6, subj_idx7, subj_idx8,
+subj_idx9, subj_idx10, subj_idx11, subj_idx12, subj_idx13, subj_idx14,
+subj_idx15, subj_idx16, subj_idx17, subj_idx18, subj_idx19, subj_idx20,
+subj_idx21, subj_idx22, subj_idx23, subj_idx24, subj_idx25, subj_idx26,
+subj_idx27, subj_idx28, subj_idx29, subj_idx30, subj_idx31, subj_idx32,
+subj_idx33, subj_idx34, subj_idx35, subj_idx36, subj_idx37, subj_idx38,
+subj_idx39, subj_idx40, subj_idx41, subj_idx42, subj_idx43, subj_idx44,
+subj_idx45, subj_idx46, subj_idx47, subj_idx48, subj_idx49, subj_idx50,
+subj_idx51, subj_idx52, subj_idx53, subj_idx54, subj_idx55, real_p, rt_new,
+response_buy2, item_id.f, wtp2, wtp3, surplus, surplus2, surplus3)`
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+Setting levels: control = 0, case = 1
+Setting direction: controls < cases
+There were 15 warnings (use warnings() to see them)

@@ -1,0 +1,142 @@
+============================================
+Running Extension C2
+Directory: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_C2
+Start time: Tue Feb 24 17:12:34 MST 2026
+============================================
+=== Extension C2: Double/Debiased ML for Causal Price Elasticity ===
+  randomForest available: TRUE
+  xgboost available: TRUE
+  Loaded 22492 observations
+
+ ====================================================================== 
+1. DATA PREPARATION
+====================================================================== 
+  Unique observations: 4218
+  Subjects: 55, Items: 20, Prices: 24
+  Y (purchase): mean = 0.551
+  D (price): range [0.00, 5.75], mean = 2.09
+  X (controls): 76 columns
+
+ ====================================================================== 
+2. NAIVE ESTIMATES (benchmarks)
+====================================================================== 
+  OLS (no controls):     theta = -0.1451 (SE = 0.0045)
+  OLS + WTP:             theta = -0.1732 (SE = 0.0040)
+  OLS + FE:              theta = -0.1590 (SE = 0.0041)
+  Logit (coef):          theta = -0.6910 (SE = 0.0266)
+  Logit (marginal fx):   dP/dPrice = -0.1709
+
+ ====================================================================== 
+3. CROSS-FITTED DML
+====================================================================== 
+
+  Running DML-LASSO (5-fold)...
+    theta = -0.17424 (SE = 0.00336, SE_clust = 0.00571)
+  Running DML-RF (5-fold)...
+    theta = -0.17104 (SE = 0.00321, SE_clust = 0.00547)
+  Running DML-XGBoost (5-fold)...
+    theta = -0.16746 (SE = 0.00330, SE_clust = 0.00579)
+
+ ====================================================================== 
+4. PRICE ELASTICITY ESTIMATES: ALL SPECIFICATIONS
+====================================================================== 
+
+  Method                      Estimate         SE                 95% CI
+------------------------------------------------------------------------ 
+  OLS (no controls)           -0.14510    0.00455  [-0.15401, -0.13619]
+  OLS + WTP                   -0.17319    0.00404  [-0.18110, -0.16528]
+  OLS + FE                    -0.15895    0.00406  [-0.16691, -0.15099]
+  Logit (coefficient)         -0.69099    0.02664  [-0.74322, -0.63877]
+  Logit (marginal effect)     -0.17092         --                     --
+  DML-LASSO                   -0.17424    0.00571  [-0.18543, -0.16305]
+  DML-RF                      -0.17104    0.00547  [-0.18176, -0.16032]
+  DML-XGBoost                 -0.16746    0.00579  [-0.17881, -0.15611]
+------------------------------------------------------------------------ 
+
+  DML stability: range = 0.00678 (4.0% of mean)
+  -> DML estimates STABLE across learners (validates robustness).
+     This parallels B1 finding: ML models agree on prediction ranking.
+
+  Bias in naive OLS: 0.02914 (16.7% of DML estimate)
+  -> DML MORE negative: naive OLS was attenuated (misspecification bias).
+     Confirms that nonlinear g(X) biases the logit price coefficient.
+
+ ====================================================================== 
+5. GENERATING FOREST PLOT
+====================================================================== 
+null device 
+          1 
+
+ ====================================================================== 
+6. GROUP AVERAGE TREATMENT EFFECTS (GATE)
+====================================================================== 
+
+  GATE by Surplus Bin:
+  Bin               theta       SE                 95% CI      N
+----------------------------------------------------------------- 
+  Clear          -0.23734  0.00676  [-0.25058, -0.22409]    881
+  Close-call     -0.16695  0.00995  [-0.18644, -0.14746]   1776
+  Moderate       -0.24445  0.01232  [-0.26861, -0.22030]    605
+  Obvious        -0.14292  0.00339  [-0.14955, -0.13628]    956
+
+  GATE by Consumer Consistency:
+  Tercile                   theta       SE                 95% CI      N
+------------------------------------------------------------------------ 
+  High-consistency       -0.17236  0.00536  [-0.18288, -0.16185]   1453
+  Low-consistency        -0.14874  0.00598  [-0.16046, -0.13701]   1382
+  Medium                 -0.19043  0.00523  [-0.20068, -0.18018]   1383
+
+  GATE by Difficulty Group:
+    Easy        : theta=-0.18161 (SE=0.00365), N=1658
+    Hard        : theta=-0.14111 (SE=0.01676), N=598
+    Medium-Easy : theta=-0.15067 (SE=0.00618), N=784
+    Medium-Hard : theta=-0.17952 (SE=0.01229), N=1178
+null device 
+          1 
+null device 
+          1 
+
+ ====================================================================== 
+7. ROBUSTNESS: SENSITIVITY TO NUMBER OF FOLDS
+====================================================================== 
+  K=3 folds:
+    lasso     : theta=-0.17384 (SE=0.00580)
+    rf        : theta=-0.16871 (SE=0.00586)
+    xgboost   : theta=-0.16597 (SE=0.00609)
+  K=5 folds:
+    lasso     : theta=-0.17424 (SE=0.00571)
+    rf        : theta=-0.17104 (SE=0.00547)
+    xgboost   : theta=-0.16746 (SE=0.00579)
+  K=10 folds:
+    lasso     : theta=-0.17439 (SE=0.00574)
+    rf        : theta=-0.17197 (SE=0.00556)
+    xgboost   : theta=-0.16895 (SE=0.00588)
+
+  Fold Sensitivity Summary:
+   K Learner      theta          se
+1  3   LASSO -0.1738418 0.005795925
+2  3      RF -0.1687116 0.005860480
+3  3 XGBOOST -0.1659711 0.006086054
+4  5   LASSO -0.1742401 0.005707978
+5  5      RF -0.1710426 0.005470161
+6  5 XGBOOST -0.1674607 0.005792820
+7 10   LASSO -0.1743886 0.005738927
+8 10      RF -0.1719712 0.005563345
+9 10 XGBOOST -0.1689485 0.005884540
+null device 
+          1 
+
+ ====================================================================== 
+8. STACKED DML
+====================================================================== 
+  Stacked DML (inverse-variance weighted):
+    theta = -0.17095 (SE = 0.00326)
+    95% CI: [-0.17735, -0.16456]
+
+  All outputs saved to: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_C2/output 
+=== Extension C2 Complete ===
+============================================
+Extension C2 complete
+End time: Tue Feb 24 17:24:57 MST 2026
+Results in: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_C2/output/
+============================================

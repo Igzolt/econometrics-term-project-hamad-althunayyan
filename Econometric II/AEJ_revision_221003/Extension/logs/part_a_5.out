@@ -1,0 +1,131 @@
+============================================
+Running Extension 5
+Directory: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_5
+Start time: Tue Feb 24 17:09:25 MST 2026
+============================================
+=== Extension 5: Algorithm Selection by Subgroup ===
+  Loaded 22000 observations
+
+  MSE Staircase by Surplus Bin:
+  surplus_bin        BDM   lasso_WO      rf_WO n_obs
+1       Clear 0.07149281 0.06543851 0.06342738  4448
+2  Close-call 0.24928453 0.18140387 0.15714331  9697
+3    Moderate 0.13240186 0.10855789 0.09831844  3006
+4     Obvious 0.03175913 0.03067800 0.03123616  4849
+null device 
+          1 
+
+  MSE Staircase by Consumer Consistency:
+  consistency_tercile        BDM   lasso_WO      rf_WO n_obs
+1    High-consistency 0.09423371 0.08890948 0.07788576  7555
+2     Low-consistency 0.21533417 0.14728245 0.13376813  7217
+3              Medium 0.14129908 0.10937712 0.09672406  7228
+null device 
+          1 
+
+  RF Marginal Advantage over LASSO (se_lasso - se_rf):
+   consistency_tercile surplus_bin   rf_vs_lasso n_obs
+1     High-consistency       Clear -0.0041551482  1701
+2     High-consistency  Close-call  0.0256872565  3147
+3     High-consistency    Moderate  0.0125800253   993
+4     High-consistency     Obvious -0.0017372650  1714
+5      Low-consistency       Clear  0.0114158118  1421
+6      Low-consistency  Close-call  0.0219701944  3235
+7      Low-consistency    Moderate  0.0051937730  1017
+8      Low-consistency     Obvious  0.0032094266  1544
+9               Medium       Clear -0.0001572208  1326
+10              Medium  Close-call  0.0251412538  3315
+11              Medium    Moderate  0.0130579912   996
+12              Medium     Obvious -0.0029441852  1591
+null device 
+          1 
+
+  Incremental Gain Decomposition:
+  surplus_bin gain_BDM_to_LASSO gain_LASSO_to_RF  gain_total pct_from_LASSO
+1       Clear       0.006054296     0.0020111256 0.008065422       75.06484
+2  Close-call       0.067880667     0.0242605581 0.092141225       73.67025
+3    Moderate       0.023843968     0.0102394516 0.034083420       69.95768
+4     Obvious       0.001081128    -0.0005581597 0.000522968      206.72921
+  pct_from_RF
+1    24.93516
+2    26.32975
+3    30.04232
+4  -106.72921
+null device 
+          1 
+
+  === Meta-Regression: RF advantage over LASSO ===
+
+  Model 1: RF_vs_LASSO ~ |surplus|
+
+Call:
+lm(formula = rf_vs_lasso ~ abs_surplus, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.73617 -0.01917 -0.00462  0.02247  0.81819 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  0.0214275  0.0011632   18.42   <2e-16 ***
+abs_surplus -0.0074695  0.0006574  -11.36   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.1257 on 21998 degrees of freedom
+Multiple R-squared:  0.005834,	Adjusted R-squared:  0.005789 
+F-statistic: 129.1 on 1 and 21998 DF,  p-value: < 2.2e-16
+
+
+  Model 2: RF_vs_LASSO ~ consumer consistency
+
+Call:
+lm(formula = rf_vs_lasso ~ subj_BDM_MSE, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.72737 -0.02120 -0.01077  0.02837  0.82057 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)   
+(Intercept)  0.007053   0.002280   3.093  0.00198 **
+subj_BDM_MSE 0.035622   0.014161   2.515  0.01189 * 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.1261 on 21998 degrees of freedom
+Multiple R-squared:  0.0002876,	Adjusted R-squared:  0.0002421 
+F-statistic: 6.328 on 1 and 21998 DF,  p-value: 0.01189
+
+
+  Model 3: RF_vs_LASSO ~ |surplus| + consistency + interaction
+
+Call:
+lm(formula = rf_vs_lasso ~ abs_surplus + subj_BDM_MSE + abs_surplus:subj_BDM_MSE, 
+    data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.73610 -0.01985 -0.00398  0.02385  0.81821 
+
+Coefficients:
+                           Estimate Std. Error t value Pr(>|t|)    
+(Intercept)               0.0213119  0.0031701   6.723 1.83e-11 ***
+abs_surplus              -0.0113244  0.0017332  -6.534 6.55e-11 ***
+subj_BDM_MSE              0.0002867  0.0197908   0.014   0.9884    
+abs_surplus:subj_BDM_MSE  0.0263303  0.0109025   2.415   0.0157 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.1257 on 21996 degrees of freedom
+Multiple R-squared:  0.006356,	Adjusted R-squared:  0.006221 
+F-statistic:  46.9 on 3 and 21996 DF,  p-value: < 2.2e-16
+
+
+  All outputs saved to: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_5/output 
+=== Extension 5 Complete ===
+============================================
+Extension 5 complete
+End time: Tue Feb 24 17:09:31 MST 2026
+Results in: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_5/output/
+============================================

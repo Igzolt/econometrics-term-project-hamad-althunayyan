@@ -1,0 +1,48 @@
+=== Figure_6: Task 49, iterations 49-49 ===
+Started: Thu Feb 12 11:18:23 MST 2026
+==============================================================
+  PARALLEL BATCH:  Figure_6 
+  Iterations:      49 to 49 
+  Task ID:         49 
+  Started:         2026-02-12 11:18:24 
+==============================================================
+
+  Working dir: /home/halthuna/Econometric II/AEJ_revision_221003/data/combined 
+
+--- Loading packages ---
+--- Applying R 4.3+ patches ---
+  tuneRF patched.
+
+--- Running iterations 49 to 49 ---
+
+  >>> Iteration 49 of 50  [Task 49] 11:18:31 nmtry = 10  OOB error = 14.24% 
+Searching left ...
+mtry = 7 	OOB error = 14.49% 
+-0.01773 0.01 
+Searching right ...
+mtry = 15 	OOB error = 14.14% 
+0.0070922 0.01 
+mtry = 12  OOB error = 14.07% 
+Searching left ...
+mtry = 8 	OOB error = 15% 
+-0.066427 0.01 
+Searching right ...
+mtry = 18 	OOB error = 13.99% 
+0.005386 0.01 
+mtry = 13  OOB error = 12.1% 
+Searching left ...
+mtry = 9 	OOB error = 12.15% 
+-0.0041754 0.01 
+Searching right ...
+mtry = 19 	OOB error = 11.74% 
+0.029228 0.01 
+mtry = 28 	OOB error = 11.84% 
+-0.0086022 0.01 
+[1] TRUE
+
+--- Saving partial results ---
+  Saved 10 matrices to:
+   /home/halthuna/Econometric II/AEJ_revision_221003/parallel_partials/partial_Figure_6_49.rds 
+  Completed at: 2026-02-12 11:21:00 
+
+Finished: Thu Feb 12 11:21:00 MST 2026

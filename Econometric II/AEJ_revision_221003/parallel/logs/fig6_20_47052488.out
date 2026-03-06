@@ -1,0 +1,50 @@
+=== Figure_6: Task 20, iterations 20-20 ===
+Started: Thu Feb 12 11:17:08 MST 2026
+==============================================================
+  PARALLEL BATCH:  Figure_6 
+  Iterations:      20 to 20 
+  Task ID:         20 
+  Started:         2026-02-12 11:17:09 
+==============================================================
+
+  Working dir: /home/halthuna/Econometric II/AEJ_revision_221003/data/combined 
+
+--- Loading packages ---
+--- Applying R 4.3+ patches ---
+  tuneRF patched.
+
+--- Running iterations 20 to 20 ---
+
+  >>> Iteration 20 of 50  [Task 20] 11:17:18 nmtry = 10  OOB error = 14.55% 
+Searching left ...
+mtry = 7 	OOB error = 14.85% 
+-0.020833 0.01 
+Searching right ...
+mtry = 15 	OOB error = 13.91% 
+0.043403 0.01 
+mtry = 22 	OOB error = 13.81% 
+0.0072595 0.01 
+mtry = 12  OOB error = 14.52% 
+Searching left ...
+mtry = 8 	OOB error = 15.45% 
+-0.064348 0.01 
+Searching right ...
+mtry = 18 	OOB error = 14.24% 
+0.01913 0.01 
+mtry = 27 	OOB error = 14.19% 
+0.0035461 0.01 
+mtry = 13  OOB error = 12.17% 
+Searching left ...
+mtry = 9 	OOB error = 12.5% 
+-0.026971 0.01 
+Searching right ...
+mtry = 19 	OOB error = 12.3% 
+-0.010373 0.01 
+[1] TRUE
+
+--- Saving partial results ---
+  Saved 10 matrices to:
+   /home/halthuna/Econometric II/AEJ_revision_221003/parallel_partials/partial_Figure_6_20.rds 
+  Completed at: 2026-02-12 11:20:37 
+
+Finished: Thu Feb 12 11:20:37 MST 2026

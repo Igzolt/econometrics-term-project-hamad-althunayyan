@@ -1,0 +1,43 @@
+=== Model 1: Δ_MSE ~ surplus bins ===
+
+Call:
+lm(formula = delta_rf_WO ~ surplus_bin, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.88424 -0.07323 -0.00899 -0.00052  0.95152 
+
+Coefficients:
+                      Estimate Std. Error t value Pr(>|t|)    
+(Intercept)           0.000523   0.003171   0.165    0.869    
+surplus_binClear      0.007542   0.004585   1.645    0.100 .  
+surplus_binClose-call 0.091618   0.003884  23.588  < 2e-16 ***
+surplus_binModerate   0.033561   0.005126   6.546 6.02e-11 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2208 on 21996 degrees of freedom
+Multiple R-squared:  0.03376,	Adjusted R-squared:  0.03363 
+F-statistic: 256.2 on 3 and 21996 DF,  p-value: < 2.2e-16
+
+
+=== Model 2: Δ_MSE ~ |surplus| (continuous) ===
+
+Call:
+lm(formula = delta_rf_WO ~ abs_surplus, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.86428 -0.07287 -0.03109  0.03646  0.92650 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  0.078717   0.002055   38.31   <2e-16 ***
+abs_surplus -0.026160   0.001161  -22.52   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2221 on 21998 degrees of freedom
+Multiple R-squared:  0.02254,	Adjusted R-squared:  0.0225 
+F-statistic: 507.4 on 1 and 21998 DF,  p-value: < 2.2e-16
+

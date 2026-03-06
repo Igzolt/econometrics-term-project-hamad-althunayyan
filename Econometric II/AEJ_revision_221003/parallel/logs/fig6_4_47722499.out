@@ -1,0 +1,50 @@
+=== Figure_6: Task 4, iteration 4 ===
+Started: Tue Feb 24 14:37:55 MST 2026
+==============================================================
+  PARALLEL BATCH:  Figure_6 
+  Iterations:      4 to 4 
+  Task ID:         4 
+  Started:         2026-02-24 14:37:56 
+==============================================================
+
+  Working dir: /home/halthuna/Econometric II/AEJ_revision_221003/data/combined 
+
+--- Loading packages ---
+--- Applying R 4.3+ patches ---
+  tuneRF patched.
+
+--- Running iterations 4 to 4 ---
+
+  >>> Iteration 4 of 50  [Task 4] 14:38:04 nmtry = 10  OOB error = 14.34% 
+Searching left ...
+mtry = 7 	OOB error = 14.57% 
+-0.015845 0.01 
+Searching right ...
+mtry = 15 	OOB error = 13.74% 
+0.042254 0.01 
+mtry = 22 	OOB error = 14.17% 
+-0.03125 0.01 
+mtry = 12  OOB error = 13.86% 
+Searching left ...
+mtry = 8 	OOB error = 15.25% 
+-0.10018 0.01 
+Searching right ...
+mtry = 18 	OOB error = 13.74% 
+0.0091075 0.01 
+mtry = 13  OOB error = 11.36% 
+Searching left ...
+mtry = 9 	OOB error = 11.57% 
+-0.017778 0.01 
+Searching right ...
+mtry = 19 	OOB error = 11.16% 
+0.017778 0.01 
+mtry = 28 	OOB error = 11.59% 
+-0.038462 0.01 
+[1] TRUE
+
+--- Saving partial results ---
+  Saved 10 matrices to:
+   /home/halthuna/Econometric II/AEJ_revision_221003/parallel_partials/partial_Figure_6_4.rds 
+  Completed at: 2026-02-24 14:41:17 
+
+Finished: Tue Feb 24 14:41:17 MST 2026

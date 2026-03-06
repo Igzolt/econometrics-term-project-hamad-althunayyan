@@ -1,0 +1,52 @@
+=== Figure_6: Task 22, iteration 22 ===
+Started: Tue Feb 24 14:39:37 MST 2026
+==============================================================
+  PARALLEL BATCH:  Figure_6 
+  Iterations:      22 to 22 
+  Task ID:         22 
+  Started:         2026-02-24 14:39:37 
+==============================================================
+
+  Working dir: /home/halthuna/Econometric II/AEJ_revision_221003/data/combined 
+
+--- Loading packages ---
+--- Applying R 4.3+ patches ---
+  tuneRF patched.
+
+--- Running iterations 22 to 22 ---
+
+  >>> Iteration 22 of 50  [Task 22] 14:39:46 nmtry = 10  OOB error = 13.79% 
+Searching left ...
+mtry = 7 	OOB error = 14.24% 
+-0.032967 0.01 
+Searching right ...
+mtry = 15 	OOB error = 14.12% 
+-0.02381 0.01 
+mtry = 12  OOB error = 14.09% 
+Searching left ...
+mtry = 8 	OOB error = 15.13% 
+-0.073477 0.01 
+Searching right ...
+mtry = 18 	OOB error = 13.79% 
+0.021505 0.01 
+mtry = 27 	OOB error = 13.41% 
+0.027473 0.01 
+mtry = 40 	OOB error = 13.84% 
+-0.032015 0.01 
+mtry = 13  OOB error = 11.69% 
+Searching left ...
+mtry = 9 	OOB error = 11.89% 
+-0.017279 0.01 
+Searching right ...
+mtry = 19 	OOB error = 11.46% 
+0.019438 0.01 
+mtry = 28 	OOB error = 11.67% 
+-0.017621 0.01 
+[1] TRUE
+
+--- Saving partial results ---
+  Saved 10 matrices to:
+   /home/halthuna/Econometric II/AEJ_revision_221003/parallel_partials/partial_Figure_6_22.rds 
+  Completed at: 2026-02-24 14:43:26 
+
+Finished: Tue Feb 24 14:43:26 MST 2026

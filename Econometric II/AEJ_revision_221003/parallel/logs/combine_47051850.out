@@ -1,0 +1,239 @@
+=== Combining all partial results ===
+Started: Thu Feb 12 12:39:09 MST 2026
+--- Combining main_analyses ---
+==============================================================
+  COMBINING RESULTS:  main_analyses 
+  Started:            2026-02-12 12:39:09 
+==============================================================
+
+  Found 50 partial files:
+     partial_main_analyses_1.rds 
+     partial_main_analyses_10.rds 
+     partial_main_analyses_11.rds 
+     partial_main_analyses_12.rds 
+     partial_main_analyses_13.rds 
+     partial_main_analyses_14.rds 
+     partial_main_analyses_15.rds 
+     partial_main_analyses_16.rds 
+     partial_main_analyses_17.rds 
+     partial_main_analyses_18.rds 
+     partial_main_analyses_19.rds 
+     partial_main_analyses_2.rds 
+     partial_main_analyses_20.rds 
+     partial_main_analyses_21.rds 
+     partial_main_analyses_22.rds 
+     partial_main_analyses_23.rds 
+     partial_main_analyses_24.rds 
+     partial_main_analyses_25.rds 
+     partial_main_analyses_26.rds 
+     partial_main_analyses_27.rds 
+     partial_main_analyses_28.rds 
+     partial_main_analyses_29.rds 
+     partial_main_analyses_3.rds 
+     partial_main_analyses_30.rds 
+     partial_main_analyses_31.rds 
+     partial_main_analyses_32.rds 
+     partial_main_analyses_33.rds 
+     partial_main_analyses_34.rds 
+     partial_main_analyses_35.rds 
+     partial_main_analyses_36.rds 
+     partial_main_analyses_37.rds 
+     partial_main_analyses_38.rds 
+     partial_main_analyses_39.rds 
+     partial_main_analyses_4.rds 
+     partial_main_analyses_40.rds 
+     partial_main_analyses_41.rds 
+     partial_main_analyses_42.rds 
+     partial_main_analyses_43.rds 
+     partial_main_analyses_44.rds 
+     partial_main_analyses_45.rds 
+     partial_main_analyses_46.rds 
+     partial_main_analyses_47.rds 
+     partial_main_analyses_48.rds 
+     partial_main_analyses_49.rds 
+     partial_main_analyses_5.rds 
+     partial_main_analyses_50.rds 
+     partial_main_analyses_6.rds 
+     partial_main_analyses_7.rds 
+     partial_main_analyses_8.rds 
+     partial_main_analyses_9.rds 
+
+  Total matrix objects: 228 
+--- Combining between_subject_analyses ---
+==============================================================
+  COMBINING RESULTS:  between_subject_analyses 
+  Started:            2026-02-12 12:39:13 
+==============================================================
+
+  Found 50 partial files:
+     partial_between_subject_analyses_1.rds 
+     partial_between_subject_analyses_10.rds 
+     partial_between_subject_analyses_11.rds 
+     partial_between_subject_analyses_12.rds 
+     partial_between_subject_analyses_13.rds 
+     partial_between_subject_analyses_14.rds 
+     partial_between_subject_analyses_15.rds 
+     partial_between_subject_analyses_16.rds 
+     partial_between_subject_analyses_17.rds 
+     partial_between_subject_analyses_18.rds 
+     partial_between_subject_analyses_19.rds 
+     partial_between_subject_analyses_2.rds 
+     partial_between_subject_analyses_20.rds 
+     partial_between_subject_analyses_21.rds 
+     partial_between_subject_analyses_22.rds 
+     partial_between_subject_analyses_23.rds 
+     partial_between_subject_analyses_24.rds 
+     partial_between_subject_analyses_25.rds 
+     partial_between_subject_analyses_26.rds 
+     partial_between_subject_analyses_27.rds 
+     partial_between_subject_analyses_28.rds 
+     partial_between_subject_analyses_29.rds 
+     partial_between_subject_analyses_3.rds 
+     partial_between_subject_analyses_30.rds 
+     partial_between_subject_analyses_31.rds 
+     partial_between_subject_analyses_32.rds 
+     partial_between_subject_analyses_33.rds 
+     partial_between_subject_analyses_34.rds 
+     partial_between_subject_analyses_35.rds 
+     partial_between_subject_analyses_36.rds 
+     partial_between_subject_analyses_37.rds 
+     partial_between_subject_analyses_38.rds 
+     partial_between_subject_analyses_39.rds 
+     partial_between_subject_analyses_4.rds 
+     partial_between_subject_analyses_40.rds 
+     partial_between_subject_analyses_41.rds 
+     partial_between_subject_analyses_42.rds 
+     partial_between_subject_analyses_43.rds 
+     partial_between_subject_analyses_44.rds 
+     partial_between_subject_analyses_45.rds 
+     partial_between_subject_analyses_46.rds 
+     partial_between_subject_analyses_47.rds 
+     partial_between_subject_analyses_48.rds 
+     partial_between_subject_analyses_49.rds 
+     partial_between_subject_analyses_5.rds 
+     partial_between_subject_analyses_50.rds 
+     partial_between_subject_analyses_6.rds 
+     partial_between_subject_analyses_7.rds 
+     partial_between_subject_analyses_8.rds 
+     partial_between_subject_analyses_9.rds 
+
+  Total matrix objects: 228 
+--- Combining between_item_analyses ---
+==============================================================
+  COMBINING RESULTS:  between_item_analyses 
+  Started:            2026-02-12 12:39:16 
+==============================================================
+
+  Found 50 partial files:
+     partial_between_item_analyses_1.rds 
+     partial_between_item_analyses_10.rds 
+     partial_between_item_analyses_11.rds 
+     partial_between_item_analyses_12.rds 
+     partial_between_item_analyses_13.rds 
+     partial_between_item_analyses_14.rds 
+     partial_between_item_analyses_15.rds 
+     partial_between_item_analyses_16.rds 
+     partial_between_item_analyses_17.rds 
+     partial_between_item_analyses_18.rds 
+     partial_between_item_analyses_19.rds 
+     partial_between_item_analyses_2.rds 
+     partial_between_item_analyses_20.rds 
+     partial_between_item_analyses_21.rds 
+     partial_between_item_analyses_22.rds 
+     partial_between_item_analyses_23.rds 
+     partial_between_item_analyses_24.rds 
+     partial_between_item_analyses_25.rds 
+     partial_between_item_analyses_26.rds 
+     partial_between_item_analyses_27.rds 
+     partial_between_item_analyses_28.rds 
+     partial_between_item_analyses_29.rds 
+     partial_between_item_analyses_3.rds 
+     partial_between_item_analyses_30.rds 
+     partial_between_item_analyses_31.rds 
+     partial_between_item_analyses_32.rds 
+     partial_between_item_analyses_33.rds 
+     partial_between_item_analyses_34.rds 
+     partial_between_item_analyses_35.rds 
+     partial_between_item_analyses_36.rds 
+     partial_between_item_analyses_37.rds 
+     partial_between_item_analyses_38.rds 
+     partial_between_item_analyses_39.rds 
+     partial_between_item_analyses_4.rds 
+     partial_between_item_analyses_40.rds 
+     partial_between_item_analyses_41.rds 
+     partial_between_item_analyses_42.rds 
+     partial_between_item_analyses_43.rds 
+     partial_between_item_analyses_44.rds 
+     partial_between_item_analyses_45.rds 
+     partial_between_item_analyses_46.rds 
+     partial_between_item_analyses_47.rds 
+     partial_between_item_analyses_48.rds 
+     partial_between_item_analyses_49.rds 
+     partial_between_item_analyses_5.rds 
+     partial_between_item_analyses_50.rds 
+     partial_between_item_analyses_6.rds 
+     partial_between_item_analyses_7.rds 
+     partial_between_item_analyses_8.rds 
+     partial_between_item_analyses_9.rds 
+
+  Total matrix objects: 228 
+--- Combining Figure_6 ---
+==============================================================
+  COMBINING RESULTS:  Figure_6 
+  Started:            2026-02-12 12:39:19 
+==============================================================
+
+  Found 50 partial files:
+     partial_Figure_6_1.rds 
+     partial_Figure_6_10.rds 
+     partial_Figure_6_11.rds 
+     partial_Figure_6_12.rds 
+     partial_Figure_6_13.rds 
+     partial_Figure_6_14.rds 
+     partial_Figure_6_15.rds 
+     partial_Figure_6_16.rds 
+     partial_Figure_6_17.rds 
+     partial_Figure_6_18.rds 
+     partial_Figure_6_19.rds 
+     partial_Figure_6_2.rds 
+     partial_Figure_6_20.rds 
+     partial_Figure_6_21.rds 
+     partial_Figure_6_22.rds 
+     partial_Figure_6_23.rds 
+     partial_Figure_6_24.rds 
+     partial_Figure_6_25.rds 
+     partial_Figure_6_26.rds 
+     partial_Figure_6_27.rds 
+     partial_Figure_6_28.rds 
+     partial_Figure_6_29.rds 
+     partial_Figure_6_3.rds 
+     partial_Figure_6_30.rds 
+     partial_Figure_6_31.rds 
+     partial_Figure_6_32.rds 
+     partial_Figure_6_33.rds 
+     partial_Figure_6_34.rds 
+     partial_Figure_6_35.rds 
+     partial_Figure_6_36.rds 
+     partial_Figure_6_37.rds 
+     partial_Figure_6_38.rds 
+     partial_Figure_6_39.rds 
+     partial_Figure_6_4.rds 
+     partial_Figure_6_40.rds 
+     partial_Figure_6_41.rds 
+     partial_Figure_6_42.rds 
+     partial_Figure_6_43.rds 
+     partial_Figure_6_44.rds 
+     partial_Figure_6_45.rds 
+     partial_Figure_6_46.rds 
+     partial_Figure_6_47.rds 
+     partial_Figure_6_48.rds 
+     partial_Figure_6_49.rds 
+     partial_Figure_6_5.rds 
+     partial_Figure_6_50.rds 
+     partial_Figure_6_6.rds 
+     partial_Figure_6_7.rds 
+     partial_Figure_6_8.rds 
+     partial_Figure_6_9.rds 
+
+  Total matrix objects: 10 
+Finished: Thu Feb 12 12:39:21 MST 2026

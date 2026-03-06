@@ -1,0 +1,98 @@
+============================================
+Running Extension 2
+Directory: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_2
+Start time: Tue Feb 24 17:09:24 MST 2026
+============================================
+=== Extension 2: Consistent vs. Inconsistent Consumers ===
+  Loaded 22000 observations, 55 subjects
+null device 
+          1 
+null device 
+          1 
+
+  MSE by Consistency Tercile:
+  consistency_tercile    MSE_BDM  MSE_rf_WO MSE_lasso_WO n_obs
+1    High-consistency 0.09423371 0.07788576   0.08890948  7555
+2     Low-consistency 0.21533417 0.13376813   0.14728245  7217
+3              Medium 0.14129908 0.09672406   0.10937712  7228
+null device 
+          1 
+null device 
+          1 
+
+  === Meta-Regression: Δ_MSE on Consumer Consistency ===
+
+  Model 1: Δ_MSE ~ subject BDM_MSE
+
+Call:
+lm(formula = delta_rf_WO ~ subj_BDM_MSE, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.86962 -0.07920 -0.03428  0.03596  0.97338 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  -0.040004   0.004014  -9.967   <2e-16 ***
+subj_BDM_MSE  0.582372   0.024926  23.364   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2219 on 21998 degrees of freedom
+Multiple R-squared:  0.02421,	Adjusted R-squared:  0.02417 
+F-statistic: 545.9 on 1 and 21998 DF,  p-value: < 2.2e-16
+
+
+  Model 2: Δ_MSE ~ |surplus| + BDM_MSE + interaction
+
+Call:
+lm(formula = delta_rf_WO ~ abs_surplus + subj_BDM_MSE + abs_surplus:subj_BDM_MSE, 
+    data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.89872 -0.07602 -0.01881  0.03336  0.96341 
+
+Coefficients:
+                          Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              -0.049026   0.005517  -8.887   <2e-16 ***
+abs_surplus               0.006444   0.003016   2.136   0.0326 *  
+subj_BDM_MSE              0.855236   0.034440  24.832   <2e-16 ***
+abs_surplus:subj_BDM_MSE -0.219552   0.018973 -11.572   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2187 on 21996 degrees of freedom
+Multiple R-squared:  0.052,	Adjusted R-squared:  0.05187 
+F-statistic: 402.2 on 3 and 21996 DF,  p-value: < 2.2e-16
+
+
+  Model 3: Δ_MSE ~ consistency terciles (High omitted)
+
+Call:
+lm(formula = delta_rf_WO ~ consistency_tercile, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.86656 -0.08407 -0.04459  0.03812  0.97444 
+
+Coefficients:
+                                   Estimate Std. Error t value Pr(>|t|)    
+(Intercept)                        0.016348   0.002566   6.370 1.92e-10 ***
+consistency_tercileLow-consistency 0.065218   0.003671  17.764  < 2e-16 ***
+consistency_tercileMedium          0.028227   0.003670   7.691 1.52e-14 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2231 on 21997 degrees of freedom
+Multiple R-squared:  0.0142,	Adjusted R-squared:  0.01411 
+F-statistic: 158.4 on 2 and 21997 DF,  p-value: < 2.2e-16
+
+
+  All outputs saved to: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_2/output 
+=== Extension 2 Complete ===
+============================================
+Extension 2 complete
+End time: Tue Feb 24 17:09:31 MST 2026
+Results in: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_2/output/
+============================================

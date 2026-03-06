@@ -1,0 +1,133 @@
+============================================
+Running Extension B3
+Directory: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_B3
+Start time: Tue Feb 24 17:12:34 MST 2026
+============================================
+=== Extension B3: Conformal Prediction Intervals ===
+  Loaded 22492 observations
+
+ ====================================================================== 
+1. CONFORMAL PREDICTION (alpha=0.10, target 90% coverage)
+====================================================================== 
+
+  Processing BDM...
+    Coverage: 93.3% (target 90%)
+    Mean interval width: 1.401 (0=empty, 1=singleton, 2=both labels)
+
+  Processing LASSO(WO)...
+    Coverage: 90.8% (target 90%)
+    Mean interval width: 1.172 (0=empty, 1=singleton, 2=both labels)
+
+  Processing RF(WO)...
+    Coverage: 90.7% (target 90%)
+    Mean interval width: 1.130 (0=empty, 1=singleton, 2=both labels)
+
+  Processing XGBoost(WO)...
+    Coverage: 91.0% (target 90%)
+    Mean interval width: 1.125 (0=empty, 1=singleton, 2=both labels)
+
+ ====================================================================== 
+2. COVERAGE AND INTERVAL WIDTH BY MODEL
+====================================================================== 
+
+        model coverage mean_width pct_singleton pct_both pct_empty n_obs
+1         BDM 93.25372   1.401156      59.88439 40.11561 0.0000000 15742
+2   LASSO(WO) 90.77627   1.171897      82.81032 17.18968 0.0000000 15742
+3      RF(WO) 90.72545   1.130352      86.81235 13.11142 0.0762292 15742
+4 XGBoost(WO) 91.04942   1.125334      87.46665 12.53335 0.0000000 15742
+null device 
+          1 
+
+ ====================================================================== 
+3. INTERVAL WIDTH BY SURPLUS BIN (Extension 1 connection)
+====================================================================== 
+
+  Interval Width by Surplus Bin:
+         model surplus_bin coverage mean_width  pct_both n_obs
+1          BDM       Clear 92.96724  1.0000000  0.000000  3114
+2          BDM  Close-call 89.06338  1.6364274 63.642737  7132
+3          BDM    Moderate 93.96388  1.5736692 57.366920  2104
+4          BDM     Obvious 96.78845  1.0000000  0.000000  3394
+5    LASSO(WO)       Clear 90.46243  0.9682081  0.000000  3114
+6    LASSO(WO)  Close-call 88.74089  1.3941391 39.413909  7132
+7    LASSO(WO)    Moderate 88.54563  1.0494297  4.942966  2104
+8    LASSO(WO)     Obvious 88.71538  0.9095463  0.000000  3394
+9       RF(WO)       Clear 90.52665  0.9710983  0.000000  3114
+10      RF(WO)  Close-call 89.06338  1.3074874 30.748738  7132
+11      RF(WO)    Moderate 88.54563  1.0527567  5.275665  2104
+12      RF(WO)     Obvious 89.86447  0.9189747  0.000000  3394
+13 XGBoost(WO)       Clear 89.85228  0.9560051  0.000000  3114
+14 XGBoost(WO)  Close-call 89.65227  1.3226304 32.263040  7132
+15 XGBoost(WO)    Moderate 88.92586  1.0503802  5.038023  2104
+16 XGBoost(WO)     Obvious 89.03948  0.9098409  0.000000  3394
+null device 
+          1 
+
+ ====================================================================== 
+4. INTERVAL WIDTH BY DIFFICULTY GROUP (Extension 6 connection)
+====================================================================== 
+
+  Interval Width by Difficulty Group:
+         model  difficulty coverage mean_width pct_both n_obs
+1          BDM        Easy 96.94421  1.0000000  0.00000  5825
+2          BDM Medium-Easy 95.51489  1.5421600 54.21600  2787
+3          BDM Medium-Hard 91.72095  1.6585417 65.85417  4759
+4          BDM        Hard 94.98736  1.8310868 83.10868  2374
+5    LASSO(WO)        Easy 90.07725  0.9210300  0.00000  5825
+6    LASSO(WO) Medium-Easy 90.77861  1.1955508 19.55508  2787
+7    LASSO(WO) Medium-Hard 90.16600  1.4131120 41.31120  4759
+8    LASSO(WO)        Hard 89.89048  1.4128054 41.28054  2374
+9       RF(WO)        Easy 90.35193  0.9186266  0.00000  5825
+10      RF(WO) Medium-Easy 90.34804  1.1492644 14.92644  2787
+11      RF(WO) Medium-Hard 90.06094  1.3347342 33.47342  4759
+12      RF(WO)        Hard 90.90143  1.3445661 34.45661  2374
+13 XGBoost(WO)        Easy 89.81974  0.9129614  0.00000  5825
+14 XGBoost(WO) Medium-Easy 90.56333  1.1270183 12.70183  2787
+15 XGBoost(WO) Medium-Hard 90.43917  1.3309519 33.09519  4759
+16 XGBoost(WO)        Hard 90.22746  1.3609941 36.09941  2374
+null device 
+          1 
+
+ ====================================================================== 
+5. INTERVAL WIDTH BY CONSUMER CONSISTENCY (Extension 2 connection)
+====================================================================== 
+
+  Interval Width by Consumer Consistency:
+         model      consistency coverage mean_width n_obs
+1          BDM High-consistency 91.41059   1.136616  5402
+2          BDM           Medium 89.86682   1.241073  5181
+3          BDM  Low-consistency 95.25286   1.676807  5161
+4    LASSO(WO) High-consistency 89.96668   1.065531  5402
+5    LASSO(WO)           Medium 90.65817   1.150936  5181
+6    LASSO(WO)  Low-consistency 88.78124   1.230382  5161
+7       RF(WO) High-consistency 90.85524   1.033506  5402
+8       RF(WO)           Medium 90.58097   1.077784  5181
+9       RF(WO)  Low-consistency 89.92443   1.222825  5161
+10 XGBoost(WO) High-consistency 90.42947   1.025731  5402
+11 XGBoost(WO)           Medium 90.07914   1.074889  5181
+12 XGBoost(WO)  Low-consistency 87.63805   1.161209  5161
+
+ ====================================================================== 
+6. PRICING IMPLICATIONS
+====================================================================== 
+
+  The pricing story:
+  Conformal prediction identifies which individual predictions are
+  'confident' (interval contains only one label) vs. 'uncertain'
+  (interval contains both labels). This matters for pricing:
+  a firm should price more aggressively on confident predictions.
+
+  Revenue Analysis (using rf(WO) predictions):
+  surplus_bin mean_pred_rf actual_buy_rate rev_point rev_actual
+1       Clear    0.5914483       0.5611511 0.7625989  0.6537770
+2  Close-call    0.6275287       0.6045736 1.1415813  1.0998871
+3    Moderate    0.5934358       0.5575516 0.8395200  0.7587325
+4     Obvious    0.4617942       0.4506084 0.5241139  0.4504021
+
+  All outputs saved to: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_B3/output 
+=== Extension B3 Complete ===
+============================================
+Extension B3 complete
+End time: Tue Feb 24 17:12:40 MST 2026
+Results in: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_B3/output/
+============================================

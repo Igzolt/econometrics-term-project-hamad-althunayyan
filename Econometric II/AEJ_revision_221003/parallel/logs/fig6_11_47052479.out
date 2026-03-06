@@ -1,0 +1,52 @@
+=== Figure_6: Task 11, iterations 11-11 ===
+Started: Thu Feb 12 11:17:08 MST 2026
+==============================================================
+  PARALLEL BATCH:  Figure_6 
+  Iterations:      11 to 11 
+  Task ID:         11 
+  Started:         2026-02-12 11:17:09 
+==============================================================
+
+  Working dir: /home/halthuna/Econometric II/AEJ_revision_221003/data/combined 
+
+--- Loading packages ---
+--- Applying R 4.3+ patches ---
+  tuneRF patched.
+
+--- Running iterations 11 to 11 ---
+
+  >>> Iteration 11 of 50  [Task 11] 11:17:19 nmtry = 10  OOB error = 14.29% 
+Searching left ...
+mtry = 7 	OOB error = 14.82% 
+-0.037102 0.01 
+Searching right ...
+mtry = 15 	OOB error = 14.07% 
+0.015901 0.01 
+mtry = 22 	OOB error = 13.86% 
+0.014363 0.01 
+mtry = 33 	OOB error = 14.07% 
+-0.014572 0.01 
+mtry = 12  OOB error = 14.42% 
+Searching left ...
+mtry = 8 	OOB error = 15% 
+-0.04028 0.01 
+Searching right ...
+mtry = 18 	OOB error = 14.32% 
+0.0070053 0.01 
+mtry = 13  OOB error = 12.07% 
+Searching left ...
+mtry = 9 	OOB error = 12.27% 
+-0.016736 0.01 
+Searching right ...
+mtry = 19 	OOB error = 11.62% 
+0.037657 0.01 
+mtry = 28 	OOB error = 11.92% 
+-0.026087 0.01 
+[1] TRUE
+
+--- Saving partial results ---
+  Saved 10 matrices to:
+   /home/halthuna/Econometric II/AEJ_revision_221003/parallel_partials/partial_Figure_6_11.rds 
+  Completed at: 2026-02-12 11:20:48 
+
+Finished: Thu Feb 12 11:20:48 MST 2026

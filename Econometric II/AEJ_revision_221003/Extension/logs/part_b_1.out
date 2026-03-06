@@ -1,0 +1,121 @@
+============================================
+Running Extension B1
+Directory: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_B1
+Start time: Tue Feb 24 17:12:34 MST 2026
+============================================
+=== Extension B1: Formal Model Comparison ===
+  Loaded 22000 observations
+  Subjects: 55, Iterations: 50
+  No XGBoost predictions found — comparing BDM, LASSO, RF only.
+
+  Models in comparison: BDM, BDM_GoS, LASSO(WO), RF(WO)
+  Mean losses:
+    BDM         : 0.149423
+    BDM_GoS     : 0.140182
+    LASSO(WO)   : 0.114783
+    RF(WO)      : 0.102407
+
+ ====================================================================== 
+2. PAIRWISE DIEBOLD-MARIANO TESTS (clustered, N=55 subjects)
+====================================================================== 
+
+  DM Statistics (positive = row model has HIGHER loss):
+             BDM BDM_GoS LASSO(WO) RF(WO)
+BDM        0.000   5.262     6.134  7.826
+BDM_GoS   -5.262   0.000     5.808  7.924
+LASSO(WO) -6.134  -5.808     0.000  5.420
+RF(WO)    -7.826  -7.924    -5.420  0.000
+
+  DM p-values (two-sided):
+            BDM BDM_GoS LASSO(WO) RF(WO)
+BDM       1e+00   3e-06     0e+00  0e+00
+BDM_GoS   3e-06   1e+00     0e+00  0e+00
+LASSO(WO) 0e+00   0e+00     1e+00  1e-06
+RF(WO)    0e+00   0e+00     1e-06  1e+00
+
+  --- Significant pairwise differences ---
+    BDM          vs BDM_GoS     : DM =  5.262, p = 0.000003 ***  -> BDM_GoS
+    BDM          vs LASSO(WO)   : DM =  6.134, p = 0.000000 ***  -> LASSO(WO)
+    BDM          vs RF(WO)      : DM =  7.826, p = 0.000000 ***  -> RF(WO)
+    BDM_GoS      vs LASSO(WO)   : DM =  5.808, p = 0.000000 ***  -> LASSO(WO)
+    BDM_GoS      vs RF(WO)      : DM =  7.924, p = 0.000000 ***  -> RF(WO)
+    LASSO(WO)    vs RF(WO)      : DM =  5.420, p = 0.000001 ***  -> RF(WO)
+
+ ====================================================================== 
+3. ROMANO-WOLF STEPDOWN (all models vs. best, FWER-controlled)
+====================================================================== 
+
+  Best model: RF(WO) (mean loss = 0.102348)
+
+  Romano-Wolf adjusted p-values (H0: model = RF(WO)):
+---------------------------------------------------------------------- 
+  Model         Mean Loss  DM t-stat    RW adj. p  Rejected?
+---------------------------------------------------------------------- 
+  BDM_GoS        0.139863      7.924     0.000000 ***   YES
+  BDM            0.149062      7.826     0.000000 ***   YES
+  LASSO(WO)      0.114738      5.420     0.000000 ***   YES
+---------------------------------------------------------------------- 
+
+  Equivalent to best (at 10%): {RF(WO)}
+  Significantly worse:         {BDM_GoS, BDM, LASSO(WO)}
+
+  -> BDM is formally, statistically inferior to ML (FWER-controlled).
+  -> RF is statistically better than LASSO (even after multiple testing).
+     Extension 5's practical point (LASSO captures 70-75%) still holds,
+     but the remaining 25-30% from RF IS statistically significant.
+
+ ====================================================================== 
+4. STRATIFIED DM TESTS BY DIFFICULTY GROUP (Extension 6)
+====================================================================== 
+
+  [Easy] N=8321
+    Best model: BDM (MSE=0.03137)
+    BDM          vs RF(WO)      : DM=-0.895, p=0.3767  -> BDM
+    BDM          vs LASSO(WO)   : DM=-1.746, p=0.0894 * -> BDM
+    LASSO(WO)    vs RF(WO)      : DM= 1.229, p=0.2272  -> RF(WO)
+    -> BDM vs RF NOT significant for Easy cases.
+    -> BDM has LOWER MSE than RF for Easy cases.
+       Validates Extension 6: ML hurts for easy problems.
+
+  [Medium-Easy] N=3982
+    Best model: RF(WO) (MSE=0.11330)
+    BDM          vs RF(WO)      : DM= 4.221, p=0.0006 *** -> RF(WO)
+    BDM          vs LASSO(WO)   : DM= 4.258, p=0.0005 *** -> LASSO(WO)
+    LASSO(WO)    vs RF(WO)      : DM= 1.435, p=0.1694  -> RF(WO)
+
+  [Medium-Hard] N=6462
+    Best model: RF(WO) (MSE=0.15623)
+    BDM          vs RF(WO)      : DM= 6.566, p=0.0000 *** -> RF(WO)
+    BDM          vs LASSO(WO)   : DM= 4.874, p=0.0000 *** -> LASSO(WO)
+    LASSO(WO)    vs RF(WO)      : DM= 4.137, p=0.0002 *** -> RF(WO)
+
+  [Hard] N=3235
+    Best model: RF(WO) (MSE=0.15897)
+    BDM          vs RF(WO)      : DM= 6.347, p=0.0000 *** -> RF(WO)
+    BDM          vs LASSO(WO)   : DM= 5.825, p=0.0000 *** -> LASSO(WO)
+    LASSO(WO)    vs RF(WO)      : DM= 2.810, p=0.0121 ** -> RF(WO)
+    -> BDM vs RF highly significant for Hard cases: ML clearly superior.
+
+ ====================================================================== 
+5. MODEL RANKING BY DIFFICULTY GROUP
+====================================================================== 
+
+  Difficulty     BDM BDM_GoS LASSO(WO)  RF(WO)    N   Best BDM_vs_RF_p
+        Easy 0.03137 0.03717   0.03468 0.03341 8321    BDM      0.3767
+ Medium-Easy 0.15294 0.13123   0.11994 0.11330 3982 RF(WO)      0.0006
+ Medium-Hard 0.22783 0.21374   0.18164 0.15623 6462 RF(WO)      0.0000
+        Hard 0.29214 0.26926   0.18094 0.15897 3235 RF(WO)      0.0000
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+
+  All outputs saved to: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_B1/output 
+=== Extension B1 Complete ===
+============================================
+Extension B1 complete
+End time: Tue Feb 24 17:12:41 MST 2026
+Results in: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_B1/output/
+============================================

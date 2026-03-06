@@ -1,0 +1,52 @@
+=== Figure_6: Task 39, iterations 39-39 ===
+Started: Thu Feb 12 11:18:24 MST 2026
+==============================================================
+  PARALLEL BATCH:  Figure_6 
+  Iterations:      39 to 39 
+  Task ID:         39 
+  Started:         2026-02-12 11:18:24 
+==============================================================
+
+  Working dir: /home/halthuna/Econometric II/AEJ_revision_221003/data/combined 
+
+--- Loading packages ---
+--- Applying R 4.3+ patches ---
+  tuneRF patched.
+
+--- Running iterations 39 to 39 ---
+
+  >>> Iteration 39 of 50  [Task 39] 11:18:35 nmtry = 10  OOB error = 14.12% 
+Searching left ...
+mtry = 7 	OOB error = 14.65% 
+-0.037567 0.01 
+Searching right ...
+mtry = 15 	OOB error = 13.79% 
+0.023256 0.01 
+mtry = 22 	OOB error = 13.76% 
+0.0018315 0.01 
+mtry = 12  OOB error = 14.8% 
+Searching left ...
+mtry = 8 	OOB error = 15.66% 
+-0.05802 0.01 
+Searching right ...
+mtry = 18 	OOB error = 14.24% 
+0.037543 0.01 
+mtry = 27 	OOB error = 14.27% 
+-0.001773 0.01 
+mtry = 13  OOB error = 11.62% 
+Searching left ...
+mtry = 9 	OOB error = 11.99% 
+-0.032609 0.01 
+Searching right ...
+mtry = 19 	OOB error = 11.39% 
+0.019565 0.01 
+mtry = 28 	OOB error = 11.69% 
+-0.026608 0.01 
+[1] TRUE
+
+--- Saving partial results ---
+  Saved 10 matrices to:
+   /home/halthuna/Econometric II/AEJ_revision_221003/parallel_partials/partial_Figure_6_39.rds 
+  Completed at: 2026-02-12 11:22:15 
+
+Finished: Thu Feb 12 11:22:15 MST 2026

@@ -1,0 +1,94 @@
+=== Model 1: Δ_MSE ~ item WTP_SD ===
+
+Call:
+lm(formula = delta_rf_WO ~ item_wtp_sd, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.83758 -0.06406 -0.04812  0.03935  0.95226 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  0.053290   0.010468   5.091  3.6e-07 ***
+item_wtp_sd -0.005377   0.008878  -0.606    0.545    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2246 on 21998 degrees of freedom
+Multiple R-squared:  1.668e-05,	Adjusted R-squared:  -2.878e-05 
+F-statistic: 0.3669 on 1 and 21998 DF,  p-value: 0.5447
+
+
+=== Model 2: Δ_MSE ~ |surplus| + WTP_SD + interaction ===
+
+Call:
+lm(formula = delta_rf_WO ~ abs_surplus + item_wtp_sd + abs_surplus:item_wtp_sd, 
+    data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.86444 -0.07285 -0.03091  0.03621  0.92633 
+
+Coefficients:
+                         Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              0.081056   0.013965   5.804 6.56e-09 ***
+abs_surplus             -0.038010   0.008135  -4.672 3.00e-06 ***
+item_wtp_sd             -0.001961   0.011935  -0.164    0.869    
+abs_surplus:item_wtp_sd  0.010002   0.006853   1.460    0.144    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2221 on 21996 degrees of freedom
+Multiple R-squared:  0.02269,	Adjusted R-squared:  0.02256 
+F-statistic: 170.3 on 3 and 21996 DF,  p-value: < 2.2e-16
+
+
+=== Model 3: Δ_MSE ~ heterogeneity terciles ===
+
+Call:
+lm(formula = delta_rf_WO ~ het_tercile, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.84080 -0.06411 -0.04873  0.03857  0.95257 
+
+Coefficients:
+                       Estimate Std. Error t value Pr(>|t|)    
+(Intercept)            0.047481   0.002567  18.499   <2e-16 ***
+het_tercileHigh-het    0.001215   0.003622   0.335    0.737    
+het_tercileMedium-het -0.002968   0.003772  -0.787    0.431    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2246 on 21997 degrees of freedom
+Multiple R-squared:  5.844e-05,	Adjusted R-squared:  -3.247e-05 
+F-statistic: 0.6428 on 2 and 21997 DF,  p-value: 0.5258
+
+
+=== COMBINED MODEL (all extensions) ===
+
+Call:
+lm(formula = delta_rf_WO ~ abs_surplus + subj_BDM_MSE + item_wtp_sd + 
+    abs_surplus:subj_BDM_MSE + abs_surplus:item_wtp_sd + subj_BDM_MSE:item_wtp_sd, 
+    data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.90835 -0.07582 -0.01904  0.03426  0.96788 
+
+Coefficients:
+                          Estimate Std. Error t value Pr(>|t|)    
+(Intercept)               0.039128   0.029170   1.341 0.179810    
+abs_surplus              -0.006818   0.008388  -0.813 0.416345    
+subj_BDM_MSE              0.300147   0.171445   1.751 0.080014 .  
+item_wtp_sd              -0.076562   0.024850  -3.081 0.002066 ** 
+abs_surplus:subj_BDM_MSE -0.226972   0.019067 -11.904  < 2e-16 ***
+abs_surplus:item_wtp_sd   0.012106   0.006755   1.792 0.073122 .  
+subj_BDM_MSE:item_wtp_sd  0.482855   0.145747   3.313 0.000925 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2187 on 21993 degrees of freedom
+Multiple R-squared:  0.05265,	Adjusted R-squared:  0.05239 
+F-statistic: 203.7 on 6 and 21993 DF,  p-value: < 2.2e-16
+

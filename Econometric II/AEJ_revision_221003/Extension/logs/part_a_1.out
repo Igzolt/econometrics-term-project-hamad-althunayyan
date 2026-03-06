@@ -1,0 +1,90 @@
+============================================
+Running Extension 1
+Directory: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_1
+Start time: Tue Feb 24 17:09:24 MST 2026
+============================================
+=== Extension 1: Close-Call vs. Obvious Decisions ===
+  Loaded 22000 observations
+
+  MSE by Surplus Bin:
+  surplus_bin    MSE_BDM MSE_BDM_GoS  MSE_rf_WO MSE_lasso_WO n_obs
+1       Clear 0.07149281  0.06820726 0.06342738   0.06543851  4448
+2  Close-call 0.24928453  0.23225837 0.15714331   0.18140387  9697
+3    Moderate 0.13240186  0.11535375 0.09831844   0.10855789  3006
+4     Obvious 0.03175913  0.03746429 0.03123616   0.03067800  4849
+null device 
+          1 
+
+  ML Improvement (Δ_MSE = BDM² - ML²) by Surplus Bin:
+  surplus_bin    delta_rf        se_rf delta_lasso     se_lasso n_obs
+1       Clear 0.008065422 0.0019343964 0.006054296 0.0012860834  4448
+2  Close-call 0.092141225 0.0029313283 0.067880667 0.0027172153  9697
+3    Moderate 0.034083420 0.0043569236 0.023843968 0.0039042176  3006
+4     Obvious 0.000522968 0.0009066312 0.001081128 0.0003371202  4849
+null device 
+          1 
+null device 
+          1 
+
+  === Meta-Regression: Δ_MSE on Surplus Bins ===
+
+  Model 1: Δ_MSE ~ surplus bins (Obvious omitted)
+
+Call:
+lm(formula = delta_rf_WO ~ surplus_bin, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.88424 -0.07323 -0.00899 -0.00052  0.95152 
+
+Coefficients:
+                      Estimate Std. Error t value Pr(>|t|)    
+(Intercept)           0.000523   0.003171   0.165    0.869    
+surplus_binClear      0.007542   0.004585   1.645    0.100 .  
+surplus_binClose-call 0.091618   0.003884  23.588  < 2e-16 ***
+surplus_binModerate   0.033561   0.005126   6.546 6.02e-11 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2208 on 21996 degrees of freedom
+Multiple R-squared:  0.03376,	Adjusted R-squared:  0.03363 
+F-statistic: 256.2 on 3 and 21996 DF,  p-value: < 2.2e-16
+
+
+  Model 2: Δ_MSE ~ |surplus| (continuous)
+
+Call:
+lm(formula = delta_rf_WO ~ abs_surplus, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.86428 -0.07287 -0.03109  0.03646  0.92650 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  0.078717   0.002055   38.31   <2e-16 ***
+abs_surplus -0.026160   0.001161  -22.52   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2221 on 21998 degrees of freedom
+Multiple R-squared:  0.02254,	Adjusted R-squared:  0.0225 
+F-statistic: 507.4 on 1 and 21998 DF,  p-value: < 2.2e-16
+
+
+  (Note: for final paper, cluster SEs at subject level using sandwich/lmtest)
+
+  Revenue Analysis by Surplus Bin:
+  surplus_bin avg_price   rev_BDM rev_rf_WO rev_improvement pct_improvement
+1     Obvious  2.922768 0.4004434 0.5241139      0.12367055       30.883404
+2       Clear  1.900967 0.6198853 0.7625989      0.14271358       23.022577
+3  Close-call  1.847092 1.0576239 1.1512586      0.09363473        8.853311
+4    Moderate  1.659930 0.6996008 0.8395200      0.13991916       19.999857
+
+  All outputs saved to: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_1/output 
+=== Extension 1 Complete ===
+============================================
+Extension 1 complete
+End time: Tue Feb 24 17:09:29 MST 2026
+Results in: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_1/output/
+============================================

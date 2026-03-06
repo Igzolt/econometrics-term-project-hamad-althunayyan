@@ -1,0 +1,13 @@
+"consistency_tercile","surplus_bin","delta_rf","n_obs"
+"High-consistency","Clear",-0.0103741540270429,1701
+"High-consistency","Close-call",0.0500079394528855,3147
+"High-consistency","Moderate",-0.0116471097683786,993
+"High-consistency","Obvious",-0.00271540256709452,1714
+"Low-consistency","Clear",0.0311687543983111,1421
+"Low-consistency","Close-call",0.133172688141573,3235
+"Low-consistency","Moderate",0.101252216322517,1017
+"Low-consistency","Obvious",0.0068550207253886,1544
+"Medium","Clear",0.00696126093514329,1326
+"Medium","Close-call",0.0920979872417908,3315
+"Medium","Moderate",0.0110912008032129,996
+"Medium","Obvious",-0.00213329981143935,1591

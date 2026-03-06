@@ -1,0 +1,68 @@
+=== EXTENSION B1: FORMAL MODEL COMPARISON ===
+
+=== DM STATISTICS (clustered, N=55) ===
+             BDM BDM_GoS LASSO(WO) RF(WO)
+BDM        0.000   5.262     6.134  7.826
+BDM_GoS   -5.262   0.000     5.808  7.924
+LASSO(WO) -6.134  -5.808     0.000  5.420
+RF(WO)    -7.826  -7.924    -5.420  0.000
+
+=== DM P-VALUES ===
+            BDM BDM_GoS LASSO(WO) RF(WO)
+BDM       1e+00   3e-06     0e+00  0e+00
+BDM_GoS   3e-06   1e+00     0e+00  0e+00
+LASSO(WO) 0e+00   0e+00     1e+00  1e-06
+RF(WO)    0e+00   0e+00     1e-06  1e+00
+
+
+=== ROMANO-WOLF STEPDOWN (vs. RF(WO)) ===
+              Model Mean_Loss DM_tstat RW_adj_p Rejected
+BDM_GoS     BDM_GoS 0.1398627 7.924117        0     TRUE
+BDM             BDM 0.1490618 7.826293        0     TRUE
+LASSO(WO) LASSO(WO) 0.1147376 5.419692        0     TRUE
+
+Equivalent to best: {RF(WO)}
+Significantly worse: {BDM_GoS, BDM, LASSO(WO)}
+
+
+=== MODEL RANKING BY DIFFICULTY ===
+  Difficulty     BDM BDM_GoS LASSO(WO)  RF(WO)    N   Best BDM_vs_RF_p
+        Easy 0.03137 0.03717   0.03468 0.03341 8321    BDM      0.3767
+ Medium-Easy 0.15294 0.13123   0.11994 0.11330 3982 RF(WO)      0.0006
+ Medium-Hard 0.22783 0.21374   0.18164 0.15623 6462 RF(WO)      0.0000
+        Hard 0.29214 0.26926   0.18094 0.15897 3235 RF(WO)      0.0000
+
+
+=== STRATIFIED DM TESTS ===
+
+[Easy] N=8321, Best=BDM
+     Model1    Model2    DM_stat    p_value Better
+1       BDM    RF(WO) -0.8951066 0.37667614    BDM
+2       BDM LASSO(WO) -1.7455800 0.08941476    BDM
+3 LASSO(WO)    RF(WO)  1.2286297 0.22718214 RF(WO)
+
+[Medium-Easy] N=3982, Best=RF(WO)
+     Model1    Model2  DM_stat      p_value    Better
+1       BDM    RF(WO) 4.220578 0.0005754965    RF(WO)
+2       BDM LASSO(WO) 4.258322 0.0005305209 LASSO(WO)
+3 LASSO(WO)    RF(WO) 1.434932 0.1694486393    RF(WO)
+
+[Medium-Hard] N=6462, Best=RF(WO)
+     Model1    Model2  DM_stat      p_value    Better
+1       BDM    RF(WO) 6.566068 1.225910e-07    RF(WO)
+2       BDM LASSO(WO) 4.874028 2.206512e-05 LASSO(WO)
+3 LASSO(WO)    RF(WO) 4.137155 2.016391e-04    RF(WO)
+
+[Hard] N=3235, Best=RF(WO)
+     Model1    Model2  DM_stat      p_value    Better
+1       BDM    RF(WO) 6.346642 7.300931e-06    RF(WO)
+2       BDM LASSO(WO) 5.824785 2.029371e-05 LASSO(WO)
+3 LASSO(WO)    RF(WO) 2.809668 1.205747e-02    RF(WO)
+
+
+=== NOTE ON MCS ===
+The Hansen-Lunde-Nason (2011) MCS procedure with T_R statistic is
+underpowered with only 55 bootstrap clusters. The max-statistic
+bootstrap distribution is too dispersed to reject, even though all
+pairwise DM tests reject at p < 0.0001. Romano-Wolf stepdown is
+used as the primary multiple testing correction.

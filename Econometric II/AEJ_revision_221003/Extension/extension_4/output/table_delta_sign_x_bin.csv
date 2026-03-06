@@ -1,0 +1,9 @@
+"surplus_sign","surplus_bin","delta_rf","se_delta","n_obs"
+"Negative (BDM: no buy)","Clear",-0.00923033261802575,0.00291522803375907,1864
+"Negative (BDM: no buy)","Close-call",0.168349766266582,0.011767814370589,1583
+"Negative (BDM: no buy)","Moderate",0.024259228125,0.00742657963392857,1280
+"Negative (BDM: no buy)","Obvious",-0.0025616558490566,0.00104508730711991,2650
+"Positive (BDM: buy)","Clear",0.0205419256965944,0.00255418538914617,2584
+"Positive (BDM: buy)","Close-call",0.108294709243697,0.00792429188663706,1785
+"Positive (BDM: buy)","Moderate",0.0413690312862109,0.00521468942745627,1726
+"Positive (BDM: buy)","Obvious",0.00424022737608004,0.00154920480147494,2199

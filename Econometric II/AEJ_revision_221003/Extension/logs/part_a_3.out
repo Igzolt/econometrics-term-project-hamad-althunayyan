@@ -1,0 +1,149 @@
+============================================
+Running Extension 3
+Directory: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_3
+Start time: Tue Feb 24 17:09:24 MST 2026
+============================================
+=== Extension 3: Uniform vs. Diverse Products ===
+  Loaded 22000 observations, 20 items
+
+  Item WTP Heterogeneity:
+   item_id item_label item_wtp_mean item_wtp_sd het_tercile
+3        3         PO      1.095455   0.7660186     Low-het
+7        7         LC      1.763636   0.9639547     Low-het
+2        2         NV      1.645455   0.9690714     Low-het
+12      12         OP      1.945455   0.9809421     Low-het
+8        8         PC      1.722727   1.0247772     Low-het
+6        6         JP      1.636364   1.0249415     Low-het
+9        9         BC      1.695455   1.0883334     Low-het
+13      13         RB      1.463636   1.1007344  Medium-het
+1        1         CK      1.931818   1.1216045  Medium-het
+14      14         VC      2.445455   1.1957592  Medium-het
+11      11         NB      2.986364   1.2012900  Medium-het
+16      16         SB      1.436364   1.2126056  Medium-het
+5        5         HS      2.504545   1.2733840  Medium-het
+10      10         KN      2.927273   1.2817024    High-het
+15      15         GB      1.813636   1.2884981    High-het
+20      20         NM      2.045455   1.2982279    High-het
+18      18         GC      2.504545   1.3127675    High-het
+4        4         CM      2.740909   1.3289543    High-het
+19      19         NG      2.340909   1.4307823    High-het
+17      17         SF      2.045455   1.4530387    High-het
+null device 
+          1 
+
+  MSE by Heterogeneity Tercile:
+  het_tercile   MSE_BDM  MSE_rf_WO MSE_lasso_WO n_obs
+1    High-het 0.1519178 0.10322191    0.1155219  7731
+2     Low-het 0.1458050 0.09832402    0.1133268  7661
+3  Medium-het 0.1506998 0.10618706    0.1156069  6608
+null device 
+          1 
+null device 
+          1 
+
+  === Meta-Regression: Δ_MSE on Product Heterogeneity ===
+
+  Model 1: Δ_MSE ~ item WTP_SD
+
+Call:
+lm(formula = delta_rf_WO ~ item_wtp_sd, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.83758 -0.06406 -0.04812  0.03935  0.95226 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  0.053290   0.010468   5.091  3.6e-07 ***
+item_wtp_sd -0.005377   0.008878  -0.606    0.545    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2246 on 21998 degrees of freedom
+Multiple R-squared:  1.668e-05,	Adjusted R-squared:  -2.878e-05 
+F-statistic: 0.3669 on 1 and 21998 DF,  p-value: 0.5447
+
+
+  Model 2: Δ_MSE ~ |surplus| + WTP_SD + interaction
+
+Call:
+lm(formula = delta_rf_WO ~ abs_surplus + item_wtp_sd + abs_surplus:item_wtp_sd, 
+    data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.86444 -0.07285 -0.03091  0.03621  0.92633 
+
+Coefficients:
+                         Estimate Std. Error t value Pr(>|t|)    
+(Intercept)              0.081056   0.013965   5.804 6.56e-09 ***
+abs_surplus             -0.038010   0.008135  -4.672 3.00e-06 ***
+item_wtp_sd             -0.001961   0.011935  -0.164    0.869    
+abs_surplus:item_wtp_sd  0.010002   0.006853   1.460    0.144    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2221 on 21996 degrees of freedom
+Multiple R-squared:  0.02269,	Adjusted R-squared:  0.02256 
+F-statistic: 170.3 on 3 and 21996 DF,  p-value: < 2.2e-16
+
+
+  Model 3: Δ_MSE ~ heterogeneity terciles (Low omitted)
+
+Call:
+lm(formula = delta_rf_WO ~ het_tercile, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.84080 -0.06411 -0.04873  0.03857  0.95257 
+
+Coefficients:
+                       Estimate Std. Error t value Pr(>|t|)    
+(Intercept)            0.047481   0.002567  18.499   <2e-16 ***
+het_tercileHigh-het    0.001215   0.003622   0.335    0.737    
+het_tercileMedium-het -0.002968   0.003772  -0.787    0.431    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2246 on 21997 degrees of freedom
+Multiple R-squared:  5.844e-05,	Adjusted R-squared:  -3.247e-05 
+F-statistic: 0.6428 on 2 and 21997 DF,  p-value: 0.5258
+
+
+  === Combined Meta-Regression (All Extensions) ===
+
+  Full Model: Δ_MSE ~ |surplus| + BDM_MSE + WTP_SD + interactions
+
+Call:
+lm(formula = delta_rf_WO ~ abs_surplus + subj_BDM_MSE + item_wtp_sd + 
+    abs_surplus:subj_BDM_MSE + abs_surplus:item_wtp_sd + subj_BDM_MSE:item_wtp_sd, 
+    data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.90835 -0.07582 -0.01904  0.03426  0.96788 
+
+Coefficients:
+                          Estimate Std. Error t value Pr(>|t|)    
+(Intercept)               0.039128   0.029170   1.341 0.179810    
+abs_surplus              -0.006818   0.008388  -0.813 0.416345    
+subj_BDM_MSE              0.300147   0.171445   1.751 0.080014 .  
+item_wtp_sd              -0.076562   0.024850  -3.081 0.002066 ** 
+abs_surplus:subj_BDM_MSE -0.226972   0.019067 -11.904  < 2e-16 ***
+abs_surplus:item_wtp_sd   0.012106   0.006755   1.792 0.073122 .  
+subj_BDM_MSE:item_wtp_sd  0.482855   0.145747   3.313 0.000925 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.2187 on 21993 degrees of freedom
+Multiple R-squared:  0.05265,	Adjusted R-squared:  0.05239 
+F-statistic: 203.7 on 6 and 21993 DF,  p-value: < 2.2e-16
+
+
+  All outputs saved to: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_3/output 
+=== Extension 3 Complete ===
+============================================
+Extension 3 complete
+End time: Tue Feb 24 17:09:31 MST 2026
+Results in: /home/halthuna/Econometric II/AEJ_revision_221003/Extension/extension_3/output/
+============================================

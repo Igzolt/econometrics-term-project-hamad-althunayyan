@@ -1,0 +1,65 @@
+=== Model 1: RF_vs_LASSO ~ |surplus| ===
+
+Call:
+lm(formula = rf_vs_lasso ~ abs_surplus, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.73617 -0.01917 -0.00462  0.02247  0.81819 
+
+Coefficients:
+              Estimate Std. Error t value Pr(>|t|)    
+(Intercept)  0.0214275  0.0011632   18.42   <2e-16 ***
+abs_surplus -0.0074695  0.0006574  -11.36   <2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.1257 on 21998 degrees of freedom
+Multiple R-squared:  0.005834,	Adjusted R-squared:  0.005789 
+F-statistic: 129.1 on 1 and 21998 DF,  p-value: < 2.2e-16
+
+
+=== Model 2: RF_vs_LASSO ~ consumer consistency ===
+
+Call:
+lm(formula = rf_vs_lasso ~ subj_BDM_MSE, data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.72737 -0.02120 -0.01077  0.02837  0.82057 
+
+Coefficients:
+             Estimate Std. Error t value Pr(>|t|)   
+(Intercept)  0.007053   0.002280   3.093  0.00198 **
+subj_BDM_MSE 0.035622   0.014161   2.515  0.01189 * 
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.1261 on 21998 degrees of freedom
+Multiple R-squared:  0.0002876,	Adjusted R-squared:  0.0002421 
+F-statistic: 6.328 on 1 and 21998 DF,  p-value: 0.01189
+
+
+=== Model 3: RF_vs_LASSO ~ |surplus| + consistency + interaction ===
+
+Call:
+lm(formula = rf_vs_lasso ~ abs_surplus + subj_BDM_MSE + abs_surplus:subj_BDM_MSE, 
+    data = df)
+
+Residuals:
+     Min       1Q   Median       3Q      Max 
+-0.73610 -0.01985 -0.00398  0.02385  0.81821 
+
+Coefficients:
+                           Estimate Std. Error t value Pr(>|t|)    
+(Intercept)               0.0213119  0.0031701   6.723 1.83e-11 ***
+abs_surplus              -0.0113244  0.0017332  -6.534 6.55e-11 ***
+subj_BDM_MSE              0.0002867  0.0197908   0.014   0.9884    
+abs_surplus:subj_BDM_MSE  0.0263303  0.0109025   2.415   0.0157 *  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.1257 on 21996 degrees of freedom
+Multiple R-squared:  0.006356,	Adjusted R-squared:  0.006221 
+F-statistic:  46.9 on 3 and 21996 DF,  p-value: < 2.2e-16
+

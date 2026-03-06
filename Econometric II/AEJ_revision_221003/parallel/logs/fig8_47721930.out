@@ -1,0 +1,26 @@
+=== Figure 8 ===
+Started: Tue Feb 24 14:30:41 MST 2026
+=== Figure 8 ===
+Started: 2026-02-24 14:30:42 
+
+mtry = 10  OOB error = 13.48% 
+Searching left ...
+mtry = 7 	OOB error = 14.2% 
+-0.053963 0.01 
+Searching right ...
+mtry = 15 	OOB error = 13.27% 
+0.015177 0.01 
+mtry = 22 	OOB error = 13.77% 
+-0.037671 0.01 
+mtry = 13  OOB error = 11.57% 
+Searching left ...
+mtry = 9 	OOB error = 11.77% 
+-0.017682 0.01 
+Searching right ...
+mtry = 19 	OOB error = 11.75% 
+-0.015717 0.01 
+[1] 0.76131
+[1] TRUE
+
+Figure 8 complete at 2026-02-24 14:40:12 
+Finished: Tue Feb 24 14:40:12 MST 2026

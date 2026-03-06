@@ -1,0 +1,13 @@
+"het_tercile","surplus_bin","delta_rf","n_obs"
+"High-het","Clear",0.0196387718446602,1648
+"High-het","Close-call",0.0970111688979362,3131
+"High-het","Moderate",0.0427860061919505,969
+"High-het","Obvious",-0.000554015128593041,1983
+"Low-het","Clear",-0.00433472995509942,1559
+"Low-het","Close-call",0.093641609196032,3665
+"Low-het","Moderate",0.0236306276303751,1093
+"Low-het","Obvious",0.00110460119047619,1344
+"Medium-het","Clear",0.008274088638195,1241
+"Medium-het","Close-call",0.0849896559048123,2901
+"Medium-het","Moderate",0.0372530127118644,944
+"Medium-het","Obvious",0.00141254927726675,1522

@@ -1,0 +1,50 @@
+=== Figure_6: Task 43, iterations 43-43 ===
+Started: Thu Feb 12 11:18:23 MST 2026
+==============================================================
+  PARALLEL BATCH:  Figure_6 
+  Iterations:      43 to 43 
+  Task ID:         43 
+  Started:         2026-02-12 11:18:24 
+==============================================================
+
+  Working dir: /home/halthuna/Econometric II/AEJ_revision_221003/data/combined 
+
+--- Loading packages ---
+--- Applying R 4.3+ patches ---
+  tuneRF patched.
+
+--- Running iterations 43 to 43 ---
+
+  >>> Iteration 43 of 50  [Task 43] 11:18:31 nmtry = 10  OOB error = 13.84% 
+Searching left ...
+mtry = 7 	OOB error = 14.42% 
+-0.041971 0.01 
+Searching right ...
+mtry = 15 	OOB error = 13.94% 
+-0.0072993 0.01 
+mtry = 12  OOB error = 14.65% 
+Searching left ...
+mtry = 8 	OOB error = 15.25% 
+-0.041379 0.01 
+Searching right ...
+mtry = 18 	OOB error = 14.37% 
+0.018966 0.01 
+mtry = 27 	OOB error = 13.81% 
+0.038664 0.01 
+mtry = 40 	OOB error = 14.22% 
+-0.02925 0.01 
+mtry = 13  OOB error = 12.07% 
+Searching left ...
+mtry = 9 	OOB error = 12.22% 
+-0.012552 0.01 
+Searching right ...
+mtry = 19 	OOB error = 12.05% 
+0.0020921 0.01 
+[1] TRUE
+
+--- Saving partial results ---
+  Saved 10 matrices to:
+   /home/halthuna/Econometric II/AEJ_revision_221003/parallel_partials/partial_Figure_6_43.rds 
+  Completed at: 2026-02-12 11:21:12 
+
+Finished: Thu Feb 12 11:21:12 MST 2026
